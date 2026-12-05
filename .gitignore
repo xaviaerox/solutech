@@ -41,3 +41,12 @@ scratch/
 .gemini/
 CHECKLIST.md
 CHANGELOG.md
+
+# Internal docs & tooling (kept locally, private copy in solutech-knowledge-base/09_PROJECTS/WEB_SOLUTECH_INTERNO)
+TASKS.md
+PROJECT_CONTEXT.md
+.agents/
+docs/
+
+# Claude / AI assistant downloads
+Claude outputs/
