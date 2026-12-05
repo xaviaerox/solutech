@@ -1298,3 +1298,28 @@ nav#main-nav {
     border-top: 1px solid var(--br);
     padding-top: 16px;
 }
+
+/* HOME — CÓMO EMPEZAMOS Y CONFIANZA */
+.start-steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: none; }
+.start-step { position: relative; padding: 28px 24px 24px; background: var(--s1); border: 1px solid var(--br); border-radius: 20px; display: flex; flex-direction: column; }
+.start-step:not(:last-child)::after { content: ""; position: absolute; top: 46px; right: -24px; width: 24px; height: 1px; background: linear-gradient(90deg, var(--o), transparent); opacity: 0.5; }
+.start-num { font-family: var(--f-h); font-size: 40px; font-weight: 800; line-height: 1; color: var(--o); margin-bottom: 18px; }
+.start-t { font-family: var(--f-h); font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.start-d { font-size: 14px; line-height: 1.6; color: var(--tm); }
+.start-link { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 600; color: var(--o); text-decoration: none; border-bottom: 1px solid rgba(232, 98, 26, 0.35); padding-bottom: 2px; transition: border-color .3s; }
+.start-link:hover, .start-link:focus-visible { border-color: var(--o); }
+.start-cta { margin-top: 40px; display: flex; justify-content: center; }
+.trust-founder { display: flex; align-items: center; gap: 24px; max-width: 760px; margin-bottom: 56px; padding: 24px; background: var(--s1); border: 1px solid var(--br); border-radius: 20px; }
+.trust-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid rgba(232, 98, 26, 0.4); }
+.trust-text p { font-size: 15px; line-height: 1.6; color: var(--tm); }
+.trust-text strong { color: #fff; font-weight: 700; }
+.trust-text .start-link { margin-top: 10px; }
+.trust .test-grid { margin-top: 0; }
+.trust-cases { margin-top: 32px; }
+@media (max-width: 900px) {
+    .start-steps { grid-template-columns: 1fr; gap: 16px; }
+    .start-step:not(:last-child)::after { display: none; }
+}
+@media (max-width: 600px) {
+    .trust-founder { flex-direction: column; text-align: center; }
+}

@@ -114,6 +114,49 @@
   </div>
 </div>
 
+<!-- CÓMO EMPEZAMOS -->
+<section class="start r" id="como-empezamos">
+  <div class="section-glow"></div>
+  <span class="section-tag">Cómo empezamos</span>
+  <h2 class="section-h">Empezar es<br><em>sencillo.</em></h2>
+  <ol class="start-steps">
+    <li class="start-step">
+      <span class="start-num" aria-hidden="true">1</span>
+      <h3 class="start-t">Revisión gratuita</h3>
+      <p class="start-d">Vamos a tu empresa 45 minutos y repasamos 10 puntos clave: copias, contraseñas, red, equipos… Sin tocar nada.</p>
+    </li>
+    <li class="start-step">
+      <span class="start-num" aria-hidden="true">2</span>
+      <h3 class="start-t">Propuesta clara</h3>
+      <p class="start-d">En 48 horas recibes un informe con lo que está bien, las 3 prioridades y un precio cerrado.</p>
+    </li>
+    <li class="start-step">
+      <span class="start-num" aria-hidden="true">3</span>
+      <h3 class="start-t">Puesta en marcha</h3>
+      <p class="start-d">Si seguimos adelante, en 4 semanas dejamos tu informática revisada, protegida y documentada.</p>
+      <a href="{{ "/servicios/#primer-mes" | relURL }}" class="start-link">Qué ocurre después de contratar</a>
+    </li>
+  </ol>
+  <div class="start-cta">
+    <a href="https://calendar.app.google/jL3ePEJk2AVSuUNs5" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'como-empezamos'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+  </div>
+</section>
+
+<!-- QUIÉN HAY DETRÁS Y QUÉ DICEN LOS CLIENTES -->
+<section class="trust r" id="clientes">
+  <div class="section-glow"></div>
+  <div class="trust-founder">
+    {{ with resources.Get "images/xavi-alonso.jpg" }}{{ $f := .Fill "176x176 center webp" }}<img src="{{ $f.RelPermalink }}" width="88" height="88" alt="Xavi Alonso, fundador de Solutech" class="trust-photo" loading="lazy">{{ end }}
+    <div class="trust-text">
+      <p>Detrás de Solutech está <strong>Xavi Alonso</strong>, técnico de Lorca con más de 12 años en telecomunicaciones y sistemas. Nuestro objetivo: que las pequeñas empresas de la zona tengan a alguien que se responsabilice de su informática, conteste al teléfono y explique las cosas claras.</p>
+      <a href="{{ "/quienes-somos/" | relURL }}" class="start-link">Conócenos</a>
+    </div>
+  </div>
+  <h2 class="section-h">Lo que dicen<br><em>nuestros clientes.</em></h2>
+  {{ partial "testimonials-grid.html" . }}
+  <a href="{{ "/casos-exito/" | relURL }}" class="start-link trust-cases">Ver casos reales</a>
+</section>
+
 {{/* OCULTO TEMPORALMENTE HASTA DEFINIR ESTRATEGIA DE EMBUDO Y BUNDLES
 <!-- IMPACT -->
 <div class="impact">
@@ -218,11 +261,11 @@
   <div class="cta-form-card" style="max-width: 680px; padding: 48px 36px;">
     <span class="section-tag">Soporte, Sistemas y Seguridad IT</span>
     <h2>¿Quieres tener la informática de tu empresa<br><em>bajo control?</em></h2>
-    <p style="max-width: 480px; font-size: 15px; margin-bottom: 32px;">Delega el soporte, el mantenimiento y la seguridad de tus sistemas en un equipo técnico cercano. Analizamos tu caso sin compromiso.</p>
+    <p style="max-width: 480px; font-size: 15px; margin-bottom: 32px;">Empieza por saber cómo está tu informática: una revisión gratuita de 45 minutos en tu empresa, sin compromiso.</p>
     
     <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="{{ "/contacto/" | relURL }}" class="btn-p">Hablar con nosotros <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      <a href="{{ "/autodiagnostico/" | relURL }}" class="btn-o">Hacer diagnóstico IT</a>
+      <a href="https://calendar.app.google/jL3ePEJk2AVSuUNs5" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'cta-final'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="{{ .Site.Params.social.whatsapp }}" class="btn-o" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
     </div>
 
     <div class="cta-note">{{ .Site.Params.email }} · Respuesta en menos de 24 h laborables · Sin compromiso</div>
