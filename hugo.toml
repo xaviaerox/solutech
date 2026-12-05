@@ -17,6 +17,8 @@ ignoreFiles = [
   email = 'xavi@solutech.blog'
   
 [params.social]
+  google_business = 'https://share.google/2W0C9kl2EodWZyv2v'
+  google_reviews = 'https://g.page/r/CT0f8dN1uP3rEBM/review'
   linkedin = 'https://www.linkedin.com/in/xaviaerox'
   instagram = 'https://www.instagram.com/xavi.solutech/'
   github = 'https://github.com/xaviaerox'
