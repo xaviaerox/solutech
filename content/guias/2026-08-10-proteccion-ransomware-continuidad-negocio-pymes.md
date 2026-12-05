@@ -8,7 +8,7 @@ tags: ["ransomware", "backup inmutable", "EDR", "continuidad de negocio", "pymes
 keywords: ["proteccion ransomware pymes almeria murcia", "backup inmutable 3 2 1 1 0", "EDR ciberseguridad pyme", "plan continuidad negocio DRP", "mantenimiento informatico solutech"]
 author: "Xavi Alonso - Solutech"
 image: "/images/blog-backup.jpg"
-business_impact: "Un ataque de ransomware paraliza las operaciones de una Pyme un promedio de 18 días. Implementar backups inmutables con respuesta EDR coordinada reduce el tiempo de recuperación a menos de 4 horas y elimina el riesgo de pago de rescates."
+business_impact: "Un ataque de ransomware paraliza las operaciones de una Pyme un promedio de 18 días. Contar con copias inmutables y una respuesta coordinada reduce mucho el tiempo de recuperación y evita depender de pagar un rescate."
 draft: false
 ---
 
@@ -57,7 +57,7 @@ El antivirus tradicional basado en firmas es ineficaz contra el ransomware moder
 
 1.  **Detección por Comportamiento (EDR):** Identificación inmediata de procesos que intenten cifrar archivos masivamente o modificar el MBR (*Master Boot Record*).
 2.  **Aislamiento Automático de Nodos:** Si un puesto o servidor muestra actividad sospechosa, el agente EDR corta automáticamente su conexión a la red local en milisegundos, impidiendo la propagación lateral.
-3.  **Monitorización Continua 24/7 (MDR):** Supervisión experta para verificar alertas, analizar telemetría e intervenir de forma proactiva.
+3.  **Monitorización continua:** Las alertas se generan de forma automática y se revisan en horario laboral (L–V, 09:00–18:00). La supervisión 24/7 por un servicio especializado (MDR) es un servicio adicional que se contrata aparte.
 
 ---
 
@@ -65,22 +65,14 @@ El antivirus tradicional basado en firmas es ineficaz contra el ransomware moder
 
 Garantizar la continuidad operativa requiere definir dos métricas clave:
 
-*   **RPO (*Recovery Point Objective*):** Máxima cantidad de datos que la empresa se puede permitir perder. Con la sincronización continua de Solutech, el RPO se reduce a **menos de 15 minutos**.
-*   **RTO (*Recovery Time Objective*):** Tiempo total necesario para volver a operar tras el incidente. Mediante la virtualización instantánea en la nube (*Disaster Recovery as a Service*), el RTO se sitúa en **menos de 4 horas**.
+*   **RPO (*Recovery Point Objective*):** Máxima cantidad de datos que la empresa se puede permitir perder. Se fija con cada cliente según la frecuencia de copia de su plan.
+*   **RTO (*Recovery Time Objective*):** Tiempo total necesario para volver a operar tras el incidente. Depende del volumen de datos y del tipo de incidente, y se documenta en el plan de continuidad de cada cliente; Solutech no garantiza un tiempo de recuperación fijo salvo pacto expreso.
 
 ---
 
-## 5. Matriz de Cobertura Micro-MSP Solutech
+## 5. Qué incluye cada plan Solutech
 
-Todos los componentes descritos en esta guía se integran de forma nativa en la **Matriz Oficial de Servicios Solutech V1**:
-
-| Característica / Plan | S Essential (99€/mes) | S Pro (149€/mes) | M Basic (199€/mes) | M Pro (299€/mes) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Protección Antivirus / EDR** | Estándar | Avanzada | Proactiva EDR | Managed MDR |
-| **Backup Nube Inmutable** | Diario (500GB) | Diario (1TB) | Continuo (2TB) | Continuo (5TB) |
-| **Prueba de Recuperación Sintética** | Trimestral | Mensual | Quincenal | Semanal |
-| **SLA de Recuperación (RTO)** | < 24h | < 12h | < 8h | < 4h |
-| **Soporte de Emergencia 24/7** | ❌ | ❌ | ✅ | ✅ |
+Las medidas de esta guía se aplican según el plan contratado. El detalle de cada plan (copias, seguridad, visitas y tiempos de respuesta en horario laboral) está en la [página de servicios](/servicios/).
 
 ---
 
