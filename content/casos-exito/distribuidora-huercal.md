@@ -4,6 +4,7 @@ date: 2025-01-10T09:00:00+01:00
 category: "Backup"
 description: "Estrategia 3-2-1 de copias de seguridad con réplica inmutable en la nube para protección contra Ransomware. Tiempo de recuperación garantizado < 2h."
 image: "images/caso-distribuidora-huercal.jpg"
+draft: true
 ---
 
 ### El Desafío

@@ -4,7 +4,7 @@
   period: "<small> / mes</small>"
   target: Tu informática, simplemente funcionando
   features:
-    - Soporte remoto ilimitado (SLA 48h)
+    - Soporte remoto (respuesta en 48 h laborables)
     - Parches y actualizaciones gestionadas
     - Seguridad básica de endpoints
     - Backup gestionado verificado
@@ -20,7 +20,7 @@
   highlight: true
   badge: Más popular
   features:
-    - Todo de S Essential (SLA 24h)
+    - Todo de S Essential (respuesta en 24 h laborables)
     - Monitorización continua de equipos y copias
     - Ciberseguridad y backup ampliados
     - Gestión de red y WiFi corporativa
@@ -34,7 +34,7 @@
   period: "<small> / mes</small>"
   target: Tu empresa gestionada como si tuvieras IT interno
   features:
-    - Todo de S Pro (SLA 24h)
+    - Todo de S Pro (respuesta en 24 h laborables)
     - Seguridad y backup totalmente gestionados
     - Documentación e inventario completos
     - Automatizaciones IT básicas
@@ -48,7 +48,7 @@
   period: "<small> / mes</small>"
   target: Tu Director IT externo, sin interrupciones
   features:
-    - Todo de M Basic (SLA prioritario 8h)
+    - Todo de M Basic (respuesta prioritaria en 8 h laborables)
     - Seguridad y backup nivel avanzado
     - Informe ejecutivo mensual
     - Roadmap y reunión tecnológica

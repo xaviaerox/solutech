@@ -1,11 +1,11 @@
 name: Xavi Alonso
-role: Operador IT & Arquitecto de Infraestructura
-location: Almería · Murcia · Remoto
+role: Fundador y técnico IT
+location: Lorca (Murcia)
 bio: >-
-  Especialista en sistemas y seguridad operativa con más de 12 años de trayectoria. Fundé Solutech para transformar la informática de las pequeñas empresas en una ventaja tranquila e invisible. Nuestro enfoque no es solo reparar cuando algo se rompe, sino diseñar infraestructuras estables que no fallen. Gestionamos tu tecnología con rigor profesional, priorizando la documentación clara, la automatización y la continuidad del negocio.
+  Especialista en sistemas y seguridad operativa con más de 12 años de trayectoria. Fundé Solutech para transformar la informática de las pequeñas empresas en una ventaja tranquila e invisible. Nuestro enfoque no es solo reparar cuando algo se rompe, sino diseñar infraestructuras estables que fallen lo menos posible y, cuando fallan, se recuperan rápido. Gestionamos tu tecnología con rigor profesional, priorizando la documentación clara, la automatización y la continuidad del negocio.
 values:
   - title: Tecnología Silenciosa
-    desc: El éxito de nuestro trabajo es que te olvides de los problemas informáticos. Monitorización activa y prevención para que tu operativa diaria nunca se detenga.
+    desc: El éxito de nuestro trabajo es que te olvides de los problemas informáticos. Monitorización activa y prevención para que los problemas se detecten antes de que paren tu trabajo.
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
   - title: Arquitectura de Continuidad
     desc: Sin soluciones improvisadas. Construimos entornos estables basados en copias de seguridad verificadas, seguridad de red y procesos automatizados.
