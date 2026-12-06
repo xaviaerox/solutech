@@ -8,7 +8,7 @@
     - Parches y actualizaciones gestionadas
     - Seguridad básica de endpoints
     - Backup gestionado verificado
-    - 1 visita preventiva al trimestre
+    - 2 visitas preventivas al año
   cta: Empezar
   link: "/contacto/?plan=s-essential"
 
@@ -24,7 +24,7 @@
     - Monitorización continua de equipos y copias
     - Ciberseguridad y backup ampliados
     - Gestión de red y WiFi corporativa
-    - 1 visita preventiva al mes
+    - 4 visitas preventivas al año
   cta: Empezar
   link: "/contacto/?plan=s-pro"
 
@@ -38,7 +38,7 @@
     - Seguridad y backup totalmente gestionados
     - Documentación e inventario completos
     - Automatizaciones IT básicas
-    - 2 visitas preventivas al mes
+    - 6 visitas preventivas al año
   cta: Empezar
   link: "/contacto/?plan=m-basic"
 
@@ -52,6 +52,6 @@
     - Seguridad y backup nivel avanzado
     - Informe ejecutivo mensual
     - Roadmap y reunión tecnológica
-    - 2 visitas preventivas al mes
+    - 12 visitas preventivas al año
   cta: Empezar
   link: "/contacto/?plan=m-pro"

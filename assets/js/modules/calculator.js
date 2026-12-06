@@ -24,7 +24,7 @@ export function initCalculator() {
         "Parches y actualizaciones gestionadas",
         "Seguridad básica de endpoints",
         "Backup verificado incluido",
-        "1 visita preventiva al trimestre"
+        "2 visitas preventivas al año"
       ]
     },
     s_pro: {
@@ -35,7 +35,7 @@ export function initCalculator() {
         "Ciberseguridad y backup ampliados",
         "Gestión de red y WiFi corporativa",
         "Inventario y documentación IT",
-        "1 visita preventiva al mes"
+        "4 visitas preventivas al año"
       ]
     },
     m_basic: {
@@ -46,7 +46,7 @@ export function initCalculator() {
         "SLA de respuesta < 24h laborables",
         "Documentación e inventario completos",
         "Automatizaciones IT básicas",
-        "2 visitas preventivas al mes"
+        "6 visitas preventivas al año"
       ]
     },
     m_pro: {
@@ -57,7 +57,7 @@ export function initCalculator() {
         "Seguridad y backup nivel avanzado",
         "Informe ejecutivo mensual",
         "Roadmap y reunión tecnológica",
-        "2 visitas preventivas al mes"
+        "12 visitas preventivas al año"
       ]
     }
   };
