@@ -2,9 +2,9 @@
 title: "Política de Privacidad"
 date: 2026-03-03T10:00:00+01:00
 draft: false
+layout: "legal"
+description: "Política de privacidad de Solutech: qué datos tratamos, para qué, con qué base legal, durante cuánto tiempo y cómo ejercer tus derechos."
 ---
-
-# Política de Privacidad
 
 **Última actualización: 2 de Septiembre de 2026**
 

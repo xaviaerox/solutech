@@ -5,13 +5,12 @@
   </a>
   <div class="nav-links" id="nav-links">
     <a href="{{ "/servicios/" | relURL }}" data-section="servicios">Servicios</a>
-    <a href="{{ "/soluciones/" | relURL }}" data-section="soluciones">Soluciones</a>
     <a href="{{ "/quienes-somos/" | relURL }}" data-section="quienes-somos">Quiénes somos</a>
     <a href="{{ "/blog/" | relURL }}" data-section="blog">Blog</a>
     <a href="{{ "/guias/" | relURL }}" data-section="guias">Guías</a>
-    <a href="{{ "/autodiagnostico/" | relURL }}" data-section="autodiagnostico">Diagnóstico IT</a>
+    <a href="{{ "/contacto/" | relURL }}" data-section="contacto">Contacto</a>
   </div>
-  <a href="{{ "/contacto/" | relURL }}" class="nav-cta">Contacto</a>
+  <a href="{{ .Site.Params.booking_url }}" class="nav-cta" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'menu'});}">Revisión gratuita</a>
   
   <!-- Botón Hamburguesa Móvil -->
   <button class="burger-menu" id="burger-menu" aria-label="Abrir menú de navegación" aria-expanded="false">

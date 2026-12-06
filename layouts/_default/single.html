@@ -109,11 +109,11 @@
         {{ end }}
 
         <div class="blog-sidebar-widget blog-cta-widget">
-          <div class="sidebar-cta-badge">Soporte y Gestión IT</div>
-          <h4 class="sidebar-cta-title">Tu informática, bajo control</h4>
-          <p class="sidebar-cta-desc">Mantenimiento preventivo, soporte y seguridad para pymes en Murcia y Almería.</p>
-          <a href="{{ "/contacto/" | relURL }}" class="btn-p btn-sm" style="width: 100%; justify-content: center;">Hablar con nosotros →</a>
-          <a href="{{ "/autodiagnostico/" | relURL }}" class="btn-o btn-sm btn-cybercheck" style="width: 100%; justify-content: center; margin-top: 8px;">Hacer diagnóstico IT</a>
+          <div class="sidebar-cta-badge">Revisión gratuita</div>
+          <h4 class="sidebar-cta-title">¿Cómo está la informática de tu empresa?</h4>
+          <p class="sidebar-cta-desc">Vamos a tu empresa 45 minutos y te decimos qué arreglar primero. Sin compromiso.</p>
+          <a href="{{ .Site.Params.booking_url }}" class="btn-p btn-sm" style="width: 100%; justify-content: center;" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'blog-sidebar'});}">Pide tu revisión gratuita</a>
+          <a href="{{ "/servicios/" | relURL }}" class="btn-o btn-sm" style="width: 100%; justify-content: center; margin-top: 8px;">Ver planes</a>
         </div>
       </aside>
     </div>

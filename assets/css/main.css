@@ -1324,3 +1324,6 @@ nav#main-nav {
     .trust-founder { flex-direction: column; text-align: center; }
 }
 .test-google { margin-top: 24px; }
+.legal-container { max-width: 860px; margin: 0 auto; }
+.booking-cta { margin: 16px 0 8px; }
+.contact-review-hint a { color: var(--o); text-decoration: underline; }

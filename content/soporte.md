@@ -3,9 +3,8 @@ title: "Portal de Soporte y Cliente"
 description: "Portal de cliente y soporte técnico de Solutech. Acceso a asistencia remota segura, gestión de tickets y contacto directo para resolución de incidencias IT."
 date: 2026-05-29
 draft: false
+layout: "legal"
 ---
-
-# Portal de Cliente Solutech
 
 Bienvenido al área de soporte técnico de Solutech. Estamos aquí para garantizar que tu negocio no se detenga.
 
@@ -35,7 +34,7 @@ También puedes abrir una incidencia directamente rellenando este formulario:
 
 Selecciona el día y la hora que mejor se adapte a tu disponibilidad para que podamos analizar tu infraestructura o resolver tus dudas en directo.
 
-{{< cal_embed >}}
+{{< booking_button label="Reservar una cita" ubicacion="soporte" >}}
 
 ---
 

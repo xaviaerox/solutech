@@ -3,9 +3,8 @@ title: "Uso de Inteligencia Artificial y Transparencia"
 description: "Conoce que Inteligencia Artificial utiliza Solutech, con que fines, que modelos empleamos y como garantizamos la privacidad y seguridad de tu informacion."
 date: 2026-09-02T00:00:00+02:00
 draft: false
+layout: "legal"
 ---
-
-# Que Inteligencia Artificial utiliza Solutech y como protegemos tu informacion?
 
 En **Solutech** apostamos por la tecnologia para ofrecer soporte informatico de precision y mantenimiento preventivo a pequenas y medianas empresas de Almeria y Murcia. Creemos firmemente que la **transparencia total** es la base indiscutible de la confianza.
 

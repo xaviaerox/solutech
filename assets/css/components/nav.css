@@ -26,7 +26,11 @@
     display: flex;
   }
   .nav-cta {
-    display: none;
+    font-size: 11px;
+    padding: 7px 10px;
+    margin-left: auto;
+    margin-right: 12px;
+    white-space: nowrap;
   }
   
   /* Comportamiento de Nav Links como desplegable móvil */

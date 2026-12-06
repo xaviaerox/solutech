@@ -97,8 +97,8 @@
     <p style="max-width: 480px; font-size: 15px; margin-bottom: 32px;">Dinos cuántos equipos tenéis y cómo trabajáis para recomendarte la opción exacta que necesita tu negocio.</p>
     
     <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="{{ "/contacto/" | relURL }}" class="btn-p">Hablar con nosotros <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      <a href="{{ "/autodiagnostico/" | relURL }}" class="btn-o">Hacer diagnóstico IT</a>
+      <a href="{{ .Site.Params.booking_url }}" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'servicios'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="{{ .Site.Params.social.whatsapp }}" class="btn-o" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
     </div>
 
     <div class="cta-note">{{ .Site.Params.email }} · Respuesta en menos de 24h</div>

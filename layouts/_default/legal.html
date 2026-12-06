@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="blog-single-wrapper">
+  <div class="section-bg bg-blog"></div>
+  <div class="section-glow"></div>
+  <div class="blog-single-container legal-container">
+    <article class="blog-post-article">
+      <header class="blog-header">
+        <h1 class="blog-title">{{ .Title }}</h1>
+      </header>
+      <div class="blog-content">
+        {{ .Content }}
+      </div>
+    </article>
+  </div>
+</section>
+{{ end }}

@@ -2,9 +2,9 @@
 title: "Aviso Legal"
 date: 2026-06-11
 draft: false
+layout: "legal"
+description: "Aviso legal de solutech.blog: datos del titular, condiciones de uso, propiedad intelectual y legislación aplicable."
 ---
-
-# Aviso Legal y Condiciones de Uso
 
 **Última actualización: 11 de Junio de 2026**
 

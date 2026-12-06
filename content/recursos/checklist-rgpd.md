@@ -5,7 +5,7 @@ description: "Descarga gratis la Checklist de Cumplimiento RGPD para PyMES. 15 p
 layout: "checklist"
 ---
 
-# Checklist de Cumplimiento RGPD
+## Checklist de Cumplimiento RGPD
 
 15 puntos esenciales que toda PyME debe cumplir para proteger los datos de sus clientes y evitar sanciones de hasta 20 millones de euros.
 

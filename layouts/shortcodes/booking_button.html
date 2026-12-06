@@ -1,0 +1,1 @@
+<p class="booking-cta"><a href="{{ site.Params.booking_url }}" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'{{ .Get "ubicacion" | default "contenido" }}'});}">{{ .Get "label" | default "Pide tu revisión gratuita" }}</a></p>

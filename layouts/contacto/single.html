@@ -49,7 +49,9 @@
     <!-- COLUMNA DERECHA: FORMULARIO PROTEGIDO -->
     <div class="cta-form-card" style="max-width: 100%; margin: 0; text-align: center;">
       <h2 style="font-size: 26px;">Cuéntanos<br><em>en qué podemos ayudarte</em></h2>
-      <p style="margin-bottom: 20px;">Te responderemos en menos de 24 horas laborables.</p>
+      <p style="margin-bottom: 12px;">Te responderemos en menos de 24 horas laborables.</p>
+      <p class="contact-review-hint" style="margin-bottom: 20px;">¿Prefieres que vayamos a verte? <a href="{{ .Site.Params.booking_url }}" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'contacto'});}">Pide tu revisión gratuita</a>.</p>
+      <script>(function(){try{var p=new URLSearchParams(location.search).get("plan");if(!p)return;var n={"s-essential":"S Essential","s-pro":"S Pro","m-basic":"M Basic","m-pro":"M Pro"}[p];if(!n)return;document.addEventListener("DOMContentLoaded",function(){var t=document.querySelector("textarea[name=mensaje]");if(t&&!t.value){t.value="Me interesa el plan "+n+". ";}});}catch(e){}})();</script>
       
       {{ partial "contact-form.html" . }}
 

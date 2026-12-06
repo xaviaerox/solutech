@@ -10,7 +10,7 @@
       <h1 class="hero-h1">Mantenimiento informático para empresas.<br><em>Bajo control.</em></h1>
       <p class="hero-p">WiFi que no llega, internet lento, copias que nadie revisa… Nos encargamos de la informática de tu empresa para que tú solo trabajes. Desde 99 €/mes, sin permanencia.</p>
       <div class="hero-actions">
-        <a href="https://calendar.app.google/jL3ePEJk2AVSuUNs5" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'hero'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="{{ .Site.Params.booking_url }}" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'hero'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         <a href="{{ "/servicios/" | relURL }}" class="btn-o">Ver planes</a>
       </div>
       <p class="hero-note">45 minutos en tu empresa · Sin compromiso</p>
@@ -138,7 +138,7 @@
     </li>
   </ol>
   <div class="start-cta">
-    <a href="https://calendar.app.google/jL3ePEJk2AVSuUNs5" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'como-empezamos'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    <a href="{{ .Site.Params.booking_url }}" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'como-empezamos'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
   </div>
 </section>
 
@@ -264,7 +264,7 @@
     <p style="max-width: 480px; font-size: 15px; margin-bottom: 32px;">Empieza por saber cómo está tu informática: una revisión gratuita de 45 minutos en tu empresa, sin compromiso.</p>
     
     <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="https://calendar.app.google/jL3ePEJk2AVSuUNs5" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'cta-final'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="{{ .Site.Params.booking_url }}" class="btn-p" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'cta-final'});}">Pide tu revisión gratuita <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
       <a href="{{ .Site.Params.social.whatsapp }}" class="btn-o" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
     </div>
 

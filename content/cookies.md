@@ -2,9 +2,9 @@
 title: "Política de Cookies"
 date: 2026-06-11
 draft: false
+layout: "legal"
+description: "Política de cookies de solutech.blog: qué cookies usamos, para qué sirven y cómo configurarlas o rechazarlas."
 ---
-
-# Política de Cookies
 
 **Última actualización: 2 de Septiembre de 2026**
 
