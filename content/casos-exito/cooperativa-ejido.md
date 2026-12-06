@@ -4,6 +4,7 @@ date: 2024-11-20T12:00:00+01:00
 category: "Infraestructura"
 description: "Reducción de hardware físico tras implementar Proxmox con 5 máquinas virtuales críticas. Mejora en la velocidad de acceso a ERP y backups centralizados."
 image: "images/caso-cooperativa-ejido.jpg"
+draft: true
 ---
 
 ### El Desafío

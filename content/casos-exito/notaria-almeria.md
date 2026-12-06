@@ -4,6 +4,7 @@ date: 2024-12-05T10:00:00+01:00
 category: "Seguridad"
 description: "Implementación de VLANs para separar wifi de invitados de gestión, firewall hardware con filtrado de contenidos y cumplimiento de normativa."
 image: "images/caso-notaria-almeria.jpg"
+draft: true
 ---
 
 ### El Desafío
