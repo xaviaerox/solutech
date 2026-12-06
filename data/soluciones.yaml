@@ -1,0 +1,43 @@
+# Lineas de soluciones a precio cerrado (Matriz V2). Las marcas citadas pertenecen a sus propietarios.
+- id: microsoft-365
+  name: "Microsoft 365"
+  brand: "Correo, Teams y OneDrive"
+  color: "#0078D4"
+  icon: mail
+  desc: "Migramos tu correo sin perder mensajes, activamos la doble verificación, ordenamos permisos y dejamos copias de seguridad configuradas. Y Azure, cuando lo necesites."
+  price: "Desde 190 €"
+- id: google-workspace
+  name: "Google Workspace"
+  brand: "Gmail, Drive y Meet"
+  color: "#4285F4"
+  icon: cloud
+  desc: "Alta o migración, cuentas seguras con doble verificación, unidades compartidas ordenadas y bajas de empleados sin perder información."
+  price: "Desde 190 €"
+- id: copias-ransomware
+  name: "Copias a prueba de ransomware"
+  brand: "Con Veeam"
+  color: "#00B336"
+  icon: database
+  desc: "Copias 3-2-1 con una copia que nadie puede borrar ni cifrar, avisos si algo falla y una prueba de recuperación real antes de entregártelo."
+  price: "Desde 249 € + nube"
+- id: redes-profesionales
+  name: "Redes profesionales"
+  brand: "UniFi y FortiGate"
+  color: "#EE3124"
+  icon: wifi
+  desc: "WiFi que llega a toda la oficina, red de invitados separada, cortafuegos profesional y la red documentada para que nadie dependa de nadie."
+  price: "Desde 390 € + equipos"
+- id: seguridad-phishing
+  name: "Seguridad y phishing"
+  brand: "Simulacros y formación"
+  color: "#e8621a"
+  icon: shield
+  desc: "Simulacro de correo fraudulento, una hora de formación para tu equipo y un plan claro de qué hacer si llega un ransomware."
+  price: "Desde 290 €"
+- id: ia-empresa
+  name: "IA en tu empresa"
+  brand: "Copilot, Gemini y automatizaciones"
+  color: "#8B5CF6"
+  icon: sparkles
+  desc: "Ponemos la IA a trabajar en tareas reales de tu negocio (correos, documentos, informes) sin que tus datos acaben donde no deben."
+  price: "Desde 350 €"
