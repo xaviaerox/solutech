@@ -1,9 +1,10 @@
 ---
 title: "Vishing Amazon: La ingeniería social que busca tu dinero y la continuidad de tu Pyme"
+seo_title: "Vishing de Amazon: cómo detectarlo"
 date: "2026-09-25T14:22:55+02:00"
 slug: "vishing-amazon-fraude-pymes-espana"
 description: "Detectada una campaña de vishing en España que suplanta a Amazon, reclamando cargos falsos. Analizamos cómo proteger a tu Pyme de esta ingeniería social."
-categories: ["Ciberseguridad", "Fraude"]
+categories: ["Ciberseguridad", "Fraude y Phishing"]
 keywords: ["vishing", "fraude telefónico", "ingeniería social", "ciberseguridad pymes", "amazon estafa"]
 business_impact: "El vishing puede provocar pérdidas financieras directas, robo de credenciales y la interrupción de la operativa empresarial si los empleados caen en la trampa."
 image: "images/news-vishing-amazon-fraude-pymes-espana.jpg"

@@ -1,9 +1,10 @@
 ---
 title: "JabaROOT: Análisis del caso de ciberespionaje, datos filtrados y lecciones para la Pyme"
+seo_title: "JabaROOT: ciberespionaje y lecciones para pymes"
 date: 2026-08-20T10:00:00+02:00
 slug: "jabaroot-filtraciones-lecciones-pymes"
 description: "El grupo hacktivista JabaROOT compromete datos de 17 millones de personas en Marruecos y amenaza con salpicar a España. Analizamos el caso y las lecciones reales de seguridad para empresas."
-categories: ["Ciberseguridad", "Amenazas Geopolíticas", "Riesgos Pyme"]
+categories: ["Ciberseguridad"]
 tags: ["ciberseguridad", "filtraciones de datos", "hacktivismo", "OSINT", "JabaROOT"]
 keywords: ["JabaROOT", "ciberseguridad pymes", "filtración de datos Marruecos", "seguridad informática pyme", "OSINT", "DMARC"]
 image: "images/news-jabaroot-filtraciones-lecciones-pymes.jpg"

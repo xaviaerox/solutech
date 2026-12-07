@@ -1,5 +1,6 @@
 ---
 title: "Vulnerabilidades en Citrix NetScaler: Protocolo de Contención para Gateways y VPNs Corporativas"
+seo_title: "Vulnerabilidades en Citrix NetScaler"
 date: 2026-07-05T19:15:34+02:00
 slug: "vulnerabilidades-netscaler-citrix-pymes-riesgo"
 description: "Guía técnica para verificar y actualizar appliances NetScaler ADC ante ataques dirigidos a pasarelas de acceso remoto en empresas medianas."

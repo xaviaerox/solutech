@@ -1,9 +1,10 @@
 ---
 title: "Infección en la cadena de suministro de LiteLLM: cómo un hook de Python compromete credenciales sin ser importado"
+seo_title: "LiteLLM: ataque a la cadena de suministro"
 date: "2026-10-25T13:31:02+02:00"
 slug: "infeccion-cadena-suministro-litellm-hooks-python"
 description: "Análisis técnico de la brecha en LiteLLM 1.107.0 en PyPI. Descubre cómo el código malicioso se ejecuta en Python sin importar la librería y el impacto en Pymes."
-categories: ["Ciberseguridad", "Desarrollo y Cloud"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["LiteLLM", "cadena de suministro", "seguridad python", "robo de credenciales", "ciberseguridad pymes"]
 business_impact: "El malware instalado a través del paquete comprometido exfiltra claves cloud, credenciales SSH y bases de datos corporativas, haciendo obligatoria una rotación completa de claves de acceso."
 image: "images/news-infeccion-cadena-suministro-litellm-hooks-python.jpg"

@@ -1,9 +1,10 @@
 ---
 title: "Casi caemos a las 11 de la noche: La estafa por WhatsApp que suplanta a tu hotel con tus datos reales"
+seo_title: "La estafa por WhatsApp que suplanta a tu hotel"
 date: 2026-08-24T23:30:00+02:00
 slug: "estafa-whatsapp-reserva-hotel-experiencia-real"
 description: "Nos ocurrió a mi pareja y a mí a última hora del día, exhaustos tras horas preparando todo: un WhatsApp del hotel con nuestros datos reales y 24 horas para 'verificar' o perder la reserva. Analizamos este caso real, la alerta INCIBE-2026-526 y cómo protegerte."
-categories: ["Ciberseguridad", "Fraude Online", "Casos Reales"]
+categories: ["Ciberseguridad", "Fraude y Phishing", "Casos Reales"]
 keywords: ["estafa whatsapp hotel", "phishing reserva hotel", "incibe 2026 526", "ciberseguridad pymes", "fraude whatsapp", "suplantacion hotel", "seguridad reservas vacaciones"]
 image: "images/news-estafa-whatsapp-reserva-hotel.jpg"
 draft: false

@@ -1,9 +1,10 @@
 ---
 title: "El bochorno de Revolut: cómo un falso oficio judicial sacó selfies y DNI de clientes por la puerta grande"
+seo_title: "Revolut y el falso oficio judicial: lecciones"
 date: "2026-09-16T14:30:00+02:00"
 slug: "revolut-brecha-seguridad-suplantacion-lecciones-pymes"
 description: "Revolut confirma la entrega de expedientes confidenciales con DNI, selfies y extractos tras un requerimiento oficial falso. Analizamos la brecha y su impacto en Pymes."
-categories: ["Ciberseguridad", "Casos Reales", "Ingeniería Social"]
+categories: ["Ciberseguridad", "Casos Reales", "Fraude y Phishing"]
 keywords: ["hackeo revolut 2026", "brecha datos revolut", "suplantacion institucional edr fraud", "fraude factura pymes murcia", "ciberseguridad empresas almeria", "protocolo verificacion pagos"]
 business_impact: "El 85% de las brechas graves en empresas no rompen firewalls: manipulan al personal para que entregue datos confidenciales o desvíe transferencias bancarias mediante buzones institucionales o de proveedores legítimos previamente comprometidos."
 image: "images/news-revolut-brecha-seguridad-suplantacion-lecciones-pymes.jpg"

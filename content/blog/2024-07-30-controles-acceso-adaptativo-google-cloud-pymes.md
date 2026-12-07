@@ -1,9 +1,10 @@
 ---
 title: "Políticas de Acceso Condicional y Zero Trust en Google Workspace: Protección del Puesto de Trabajo Remoto"
+seo_title: "Acceso condicional y Zero Trust en Google Workspace"
 date: 2024-07-30T00:00:00+02:00
 slug: "controles-acceso-adaptativo-google-cloud-pymes"
 description: "Guía de configuración de directivas Context-Aware Access basadas en la salud del dispositivo, red corporativa y autenticación FIDO2."
-categories: ["Ciberseguridad", "Google Cloud", "Gestión de Identidades"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["Controles de seguridad Google Cloud", "Acceso Adaptativo Google Cloud", "Ciberseguridad Pymes", "IAM Google Cloud", "Zero Trust", "Protección de datos en la nube"]
 image: "images/blog-controles-acceso-adaptativo-google-cloud-pymes.jpg"
 draft: false

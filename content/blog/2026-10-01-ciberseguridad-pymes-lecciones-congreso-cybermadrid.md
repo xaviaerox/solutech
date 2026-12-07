@@ -1,5 +1,6 @@
 ---
 title: "Ciberseguridad para Pymes: Lecciones Clave del II Congreso de CyberMadrid"
+seo_title: "Lecciones del II Congreso CyberMadrid"
 date: "2026-10-01T15:55:44+02:00"
 slug: "ciberseguridad-pymes-lecciones-congreso-cybermadrid"
 description: "Analizamos las conclusiones del II Congreso de Ciberseguridad para Pymes de CyberMadrid: el factor humano, la IA y soluciones prácticas para proteger su negocio."
@@ -30,7 +31,7 @@ Este espacio permite a las organizaciones conocer y probar soluciones de protecc
 
 Uno de los mensajes más potentes del congreso fue la desmitificación de la idea de que una Pyme necesita una gran estructura o presupuesto para protegerse. Se presentaron alternativas prácticas y asumibles.
 
-Modelos como el **Virtual CISO** permiten a las empresas acceder a experiencia de alto nivel sin la necesidad de contratar un directivo a tiempo completo. Los **SOC gestionados o externalizados** ofrecen monitorización 24/7 y respuesta a incidentes, democratizando el acceso a capacidades avanzadas.
+Modelos como el **Virtual CISO** permiten a las empresas acceder a experiencia de alto nivel sin la necesidad de contratar un directivo a tiempo completo. Los **SOC gestionados o externalizados** ofrecen monitorización continua y respuesta a incidentes, democratizando el acceso a capacidades avanzadas.
 
 Otras soluciones incluyen evaluaciones de seguridad, monitorización de la superficie de ataque y servicios especializados. Estas opciones permiten a las Pymes elevar su nivel de protección de forma eficiente y escalable.
 

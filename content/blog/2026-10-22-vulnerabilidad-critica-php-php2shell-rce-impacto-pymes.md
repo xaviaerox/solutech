@@ -1,9 +1,10 @@
 ---
 title: "Alerta crítica PHP2Shell (CVE-2026-109618 y CVE-2026-109619): cómo el fallo del motor PHP compromete empresas sin contraseña"
+seo_title: "PHP2Shell: fallo crítico en PHP"
 date: "2026-10-22T07:35:00+02:00"
 slug: "vulnerabilidad-critica-php-php2shell-rce-impacto-pymes"
 description: "Análisis exhaustivo de PHP2Shell (CVE-2026-109618 y CVE-2026-109619): cómo afecta la vulnerabilidad RCE de PHP a nivel global y qué conlleva para tu Pyme."
-categories: ["Ciberseguridad", "Análisis de Amenazas", "Vulnerabilidades"]
+categories: ["Ciberseguridad", "Vulnerabilidades"]
 keywords: ["vulnerabilidad php 2026", "php2shell", "CVE-2026-109618", "CVE-2026-109619", "seguridad web pymes murcia", "mantenimiento informatico almeria", "parche php rce"]
 business_impact: "Dos fallos críticos de ejecución remota de código (CVSS 9.2) en el núcleo de PHP permiten tomar el control de servidores web, tiendas online y ERPs corporativos antes siquiera de pasar por la pantalla de inicio de sesión."
 image: "images/news-vulnerabilidad-critica-php-php2shell-rce-impacto-pymes.jpg"

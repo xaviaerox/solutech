@@ -1,9 +1,10 @@
 ---
 title: "El 62% de las empresas evita ciberataques en 2026: el foco gira de la privacidad a la parálisis operativa"
+seo_title: "Ciberataques 2026: de la privacidad a la parálisis"
 date: "2026-09-17T14:02:54+02:00"
 slug: "empresas-evitan-ciberataques-2026-continuidad-negocio"
 description: "El Informe Hiscox 2026 confirma un cambio de paradigma: el 50% de las Pymes teme más el tiempo de inactividad que la fuga de datos. Analizamos el impacto."
-categories: ["Ciberseguridad", "Consultoría IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["informe hiscox 2026", "ciberseguridad pymes", "continuidad de negocio", "coste ciberataque", "soporte informatico pymes"]
 business_impact: "Un ciberataque en 2026 ya no busca robar archivos en silencio, sino paralizar la facturación. El 50% de las Pymes señala el tiempo de inactividad como su mayor riesgo operativo."
 image: "images/news-empresas-evitan-ciberataques-2026-continuidad-negocio.jpg"
@@ -61,7 +62,7 @@ Asegurar la resiliencia operativa de una Pyme en Murcia, Almería o Alicante no 
 
 1. **Respaldos Inmutables fuera de Red:** Configurar sistemas de copias de seguridad redundadas con inmutabilidad (Storage WORM). Incluso si un código malicioso logra cifrar la red local, los datos de la empresa permanecerán intactos y restaurables en tiempo récord.
 2. **Gestión de Identidades Zero-Knowledge:** Implementar el acceso multifactor (MFA) obligatorio en todos los endpoints e integrar una bóveda corporativa de credenciales que impida la reutilización de contraseñas por parte de los empleados.
-3. **Monitorización SOC Preventiva 24/7:** Adoptar un modelo de informática gestionada donde la detección de anomalías se realice en tiempo real, aislando cualquier equipo sospechoso antes de que la amenaza pueda propagarse por la red interna.
+3. **Monitorización preventiva:** Adoptar un modelo de informática gestionada donde la detección de anomalías se realice en tiempo real, aislando cualquier equipo sospechoso antes de que la amenaza pueda propagarse por la red interna.
 
 En Solutech actuamos como el socio tecnológico de confianza para las Pymes locales, garantizando una infraestructura sólida, protegida y supervisada de forma continua para que la operativa de tu negocio jamás sufra una interrupción inesperada.
 

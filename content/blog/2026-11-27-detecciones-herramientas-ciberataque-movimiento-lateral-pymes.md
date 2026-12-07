@@ -1,5 +1,6 @@
 ---
 title: "2 millones de alertas por uso de herramientas avanzadas: cómo los atacantes camuflan la intrusión en redes Pyme"
+seo_title: "Cómo se camuflan los atacantes en tu red"
 date: "2026-11-27T18:39:28+02:00"
 slug: "detecciones-herramientas-ciberataque-movimiento-lateral-pymes"
 description: "Más de 2,1 millones de detecciones de herramientas como Cobalt Strike y NetExec revelan la preferencia por el movimiento lateral invisible en Pymes."

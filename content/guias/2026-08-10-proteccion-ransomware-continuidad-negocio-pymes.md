@@ -1,5 +1,6 @@
 ---
 title: "Guía Definitiva de Protección frente a Ransomware y Continuidad de Negocio para Pymes en 2026"
+seo_title: "Guía de protección frente a ransomware"
 date: 2026-08-10T10:00:00+02:00
 slug: "proteccion-ransomware-continuidad-negocio-pymes"
 description: "Estrategia integral contra el ransomware en 2026: arquitectura de backup inmutable 3-2-1-1-0, EDR/MDR gestionado, plan de continuidad (DRP) y salvaguarda de facturación para Pymes en Almería y Murcia."

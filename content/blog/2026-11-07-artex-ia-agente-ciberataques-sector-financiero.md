@@ -1,5 +1,6 @@
 ---
 title: "La Inteligencia Artificial Agente como Arma Ofensiva: Storm-3358 y la Automatización de Vulnerabilidades con ARTEX"
+seo_title: "ARTEX y Storm-3358: la IA como arma"
 date: "2026-11-07T15:20:49+02:00"
 slug: "artex-ia-agente-ciberataques-sector-financiero"
 description: "El grupo criminal Storm-3358 utiliza el framework de IA agente ARTEX para explotar fallos web y desplegar troyanos a velocidad de máquina. Analizamos el riesgo para empresas."
@@ -83,7 +84,7 @@ Para contrarrestar este nivel de automatización, la arquitectura de seguridad d
 
 La evolución de amenazas como ARTEX demuestra que la seguridad reactiva ha quedado obsoleta. En Solutech ayudamos a las empresas a migrar hacia un modelo de gestión informática donde la infraestructura se audita y monitoriza de forma continua.
 
-A través de nuestras soluciones de supervisión SOC 24/7, la implantación de políticas Zero-Trust para la gestión de identidades y la verificación periódica de copias de seguridad inmutables, garantizamos que su negocio permanezca operativo incluso frente a vectores de ataque automatizados por inteligencia artificial.
+A través de nuestras soluciones de supervisión continua, la implantación de políticas Zero-Trust para la gestión de identidades y la verificación periódica de copias de seguridad inmutables, garantizamos que su negocio permanezca operativo incluso frente a vectores de ataque automatizados por inteligencia artificial.
 
 ## Preguntas Frecuentes
 

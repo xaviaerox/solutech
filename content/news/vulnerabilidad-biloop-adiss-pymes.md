@@ -1,9 +1,10 @@
 ---
 title: "Fallo de Autorización en Biloop de Adiss: Pasos para Blindar la Gestión Contable en Despachos"
+seo_title: "Fallo en Biloop de Adiss: qué hacer"
 date: 2026-07-09T21:45:11+02:00
 slug: "vulnerabilidad-biloop-adiss-pymes"
 description: "Análisis de la vulnerabilidad en plataformas de sincronización bancaria y contable, y directivas de control de acceso para proteger datos fiscales de clientes."
-categories: ["Ciberseguridad", "Vulnerabilidades", "INCIBE"]
+categories: ["Ciberseguridad", "Vulnerabilidades"]
 keywords: ["Biloop Adiss", "vulnerabilidad autorización", "ciberseguridad pymes", "protección datos", "INCIBE", "riesgos empresariales"]
 image: "images/news-vulnerabilidad-biloop-adiss-pymes.jpg"
 draft: false

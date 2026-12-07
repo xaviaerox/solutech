@@ -1,5 +1,6 @@
 ---
 title: "IA en su Pyme: El 100% de las empresas expuestas y cómo protegerse"
+seo_title: "IA en la pyme: exposición y cómo protegerse"
 date: 2026-08-17T09:35:10+02:00
 slug: "ia-pymes-exposicion-seguridad-proteccion"
 description: "Descubra por qué el 100% de las Pymes está expuesto a riesgos de IA y las claves para proteger sus herramientas. Solutech le guía en la seguridad de IA."

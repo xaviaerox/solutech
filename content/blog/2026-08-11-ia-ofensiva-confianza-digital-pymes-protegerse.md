@@ -1,5 +1,6 @@
 ---
 title: "IA Ofensiva: El Nuevo Campo de Batalla de la Confianza Digital para Pymes (y Cómo Protegerse)"
+seo_title: "IA ofensiva: cómo protege su confianza una pyme"
 date: 2026-08-11T10:07:24+02:00
 slug: "ia-ofensiva-confianza-digital-pymes-protegerse"
 description: "Descubra cómo la IA ofensiva transforma los ciberataques, erosionando la confianza digital. Conozca los riesgos para su Pyme y las estrategias de protección."

@@ -1,9 +1,10 @@
 ---
 title: "Vulnerabilidades Graves en Flowise: ¿Su Pyme de Almería o Murcia está en Riesgo?"
+seo_title: "Vulnerabilidades graves en Flowise: qué hacer"
 date: 2026-08-05T11:15:34+02:00
 slug: "vulnerabilidades-criticas-flowise-pymes-almeria-murcia"
 description: "Descubra las múltiples vulnerabilidades en Flowise y cómo afectan a su pyme. Solutech le guía para proteger sus automatizaciones y datos en Almería y Murcia."
-categories: ["Ciberseguridad", "Automatización", "Productividad"]
+categories: ["Ciberseguridad", "Inteligencia Artificial", "Gestión IT"]
 keywords: ["vulnerabilidades Flowise", "seguridad pymes", "automatización segura", "ciberseguridad Almería", "ciberseguridad Murcia", "riesgos IA pymes"]
 author: "Xavi Alonso · Solutech"
 image: "images/news-vulnerabilidades-criticas-flowise-pymes-almeria-murcia.jpg"

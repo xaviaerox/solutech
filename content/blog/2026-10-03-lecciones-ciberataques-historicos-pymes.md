@@ -1,5 +1,6 @@
 ---
 title: "Lecciones de la Historia: Cómo los Mayores Ciberataques Podrían Haberse Evitado en su Pyme"
+seo_title: "Grandes ciberataques: lecciones para tu pyme"
 date: "2026-10-03T14:07:07+02:00"
 slug: "lecciones-ciberataques-historicos-pymes"
 description: "Analizamos los ciberataques más devastadores de la historia para revelar errores comunes y evitables. Descubra cómo proteger su Pyme con estrategias de ciberseguridad proactivas."
@@ -77,7 +78,7 @@ La conclusión es clara: la mejor defensa no reside en la tecnología más cara,
 
 > 💡 **Accede aquí:** [Guía para Implementar MFA Obligatorio en Servidor SSH](/guias/implementar-mfa-obligatorio-servidor-ssh) (*Proteja sus accesos críticos con autenticación multifactor*).
 
-En Solutech, entendemos que la ciberseguridad para Pymes debe ser práctica y efectiva. Nuestro modelo de Proveedor de Servicios Gestionados (MSP) se centra en la prevención, monitorizando sus sistemas 24/7 y aplicando estas estrategias fundamentales para proteger su negocio de las amenazas más comunes y devastadoras.
+En Solutech, entendemos que la ciberseguridad para Pymes debe ser práctica y efectiva. Nuestro modelo de Proveedor de Servicios Gestionados (MSP) se centra en la prevención, monitorizando sus sistemas de forma continua y aplicando estas estrategias fundamentales para proteger su negocio de las amenazas más comunes y devastadoras.
 
 ## Preguntas Clave sobre Prevención de Ciberataques
 

@@ -1,9 +1,10 @@
 ---
 title: "Comparativa de Seguridad en Correo: Microsoft Defender for Office 365 vs Filtros Anti-Phishing Avanzados"
+seo_title: "Microsoft Defender vs filtros antiphishing"
 date: 2026-06-16T22:57:22+02:00
 slug: "analisis-benchmarking-seguridad-email-microsoft-defender-pymes"
 description: "Evaluación técnica de tasas de bloqueo de spear phishing, protección contra malware en adjuntos y optimización de costes de licenciamiento."
-categories: ["Ciberseguridad", "Email Security", "Microsoft Defender"]
+categories: ["Ciberseguridad"]
 keywords: ["Microsoft Defender", "seguridad email", "Pymes", "ciberseguridad", "email security benchmarking"]
 image: "images/blog-analisis-benchmarking-seguridad-email-microsoft-defender-pymes.jpg"
 draft: false

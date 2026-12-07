@@ -1,9 +1,10 @@
 ---
 title: "Coexistencia de Múltiples Atacantes en una Misma Red: Protocolo de Respuesta Forense Avanzada"
+seo_title: "Dos atacantes en la misma red: cómo responder"
 date: 2026-06-23T12:33:13+02:00
 slug: "doble-amenaza-ciberatacantes-paralelo-red"
 description: "Qué hacer cuando dos grupos criminales operan en tus servidores al mismo tiempo tras la filtración de credenciales en la Dark Web."
-categories: ["Ciberseguridad", "Análisis de Amenazas"]
+categories: ["Ciberseguridad"]
 keywords: ["ciberataque paralelo", "detección de amenazas", "respuesta a incidentes", "seguridad Pymes", "vulnerabilidades SharePoint", "MFA"]
 image: "images/blog-doble-amenaza-ciberatacantes-paralelo-red.jpg"
 draft: false

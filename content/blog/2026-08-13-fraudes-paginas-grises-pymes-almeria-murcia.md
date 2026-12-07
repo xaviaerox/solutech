@@ -1,9 +1,10 @@
 ---
 title: "Fraudes 'Grises' en la Red: Cómo las Pymes de Almería y Murcia pueden protegerse de estafas sutiles"
+seo_title: "Fraudes 'grises' en la red: cómo protegerse"
 date: 2026-08-13T09:58:00+02:00
 slug: "fraudes-paginas-grises-pymes-almeria-murcia"
 description: "Descubre cómo las 'páginas grises' manipulan a usuarios de Pymes en Europa, y qué medidas de ciberseguridad implementar para proteger tu negocio en Almería y Murcia."
-categories: ["Ciberseguridad", "Fraude Online"]
+categories: ["Ciberseguridad", "Fraude y Phishing"]
 keywords: ["páginas grises", "estafas online pymes", "ciberseguridad pymes", "fraude digital", "protección empresarial", "seguridad web"]
 image: "images/news-fraudes-paginas-grises-pymes-almeria-murcia.jpg"
 draft: false

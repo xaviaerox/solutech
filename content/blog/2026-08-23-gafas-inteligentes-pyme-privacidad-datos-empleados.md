@@ -1,9 +1,10 @@
 ---
 title: "Gafas Inteligentes en la Pyme: ¿Una Amenaza Invisible para la Privacidad de sus Datos y Empleados?"
+seo_title: "Gafas inteligentes en la oficina y privacidad"
 date: 2026-08-23T09:21:45+02:00
 slug: "gafas-inteligentes-pyme-privacidad-datos-empleados"
 description: "Las gafas inteligentes de Meta plantean nuevos riesgos de privacidad para Pymes. Descubra cómo proteger los datos de su empresa y empleados de la recopilación no autorizada."
-categories: ["Ciberseguridad", "Privacidad de Datos", "IOT"]
+categories: ["Ciberseguridad", "Protección de Datos"]
 keywords: ["gafas inteligentes", "privacidad pymes", "riesgos iot", "ciberseguridad empresarial", "protección de datos", "rgpd pymes"]
 image: "images/news-gafas-inteligentes-pyme-privacidad-datos-empleados.jpg"
 draft: false

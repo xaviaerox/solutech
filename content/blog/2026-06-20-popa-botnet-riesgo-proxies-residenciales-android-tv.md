@@ -1,9 +1,10 @@
 ---
 title: "Botnet Popa: Cómo los Reproductores Android TV en Oficinas se Convierten en Nodos Proxy de Ciberataques"
+seo_title: "Botnet Popa: el riesgo de los Android TV en la oficina"
 date: 2026-06-20T10:21:24+02:00
 slug: "popa-botnet-riesgo-proxies-residenciales-android-tv"
 description: "Investigación sobre el malware Popa y la explotación de smart boxes desatendidas en salas de reuniones para el tráfico de proxies residenciales."
-categories: ["Ciberseguridad", "Riesgos Tecnológicos", "Seguridad de Red"]
+categories: ["Ciberseguridad"]
 keywords: ["Popa botnet", "proxies residenciales", "Android TV box", "ciberseguridad Pymes", "seguridad de red", "malware Android"]
 image: "images/blog-popa-botnet-riesgo-proxies-residenciales-android-tv.jpg"
 draft: false

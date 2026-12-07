@@ -1,5 +1,6 @@
 ---
 title: "La era de la seguridad agéntica: cómo defender a tu Pyme cuando los ciberataques los ejecuta la IA"
+seo_title: "Seguridad agéntica: defensa frente a la IA"
 date: "2026-11-21T16:33:19+02:00"
 slug: "seguridad-agentica-microsoft-perception-pymes"
 description: "Analizamos Microsoft Perception y el cambio de paradigma en ciberseguridad: la IA ya no solo asiste, ejecuta ataques y defensas a velocidad de máquina."
@@ -74,7 +75,7 @@ Para una empresa pequeña o mediana en Murcia, Almería o Alicante, la adopción
 En **Solutech** ayudamos a las Pymes a adaptar su infraestructura a la era agéntica mediante tres fases operativas:
 
 - **Auditoría de Identidad y Superficie de Exposición:** Evaluamos los permisos de usuarios y agentes informáticos para garantizar el principio de mínimo privilegio.
-- **Despliegue de SOC Gestionado y Sentinel:** Monitorizamos la telemetría de tu empresa 24/7, conteniendo amenazas sin interrumpir la actividad del negocio.
+- **Despliegue de SOC Gestionado y Sentinel:** Monitorizamos la telemetría de tu empresa de forma continua, conteniendo amenazas sin interrumpir la actividad del negocio.
 - **Copia de Seguridad Inmutable 3-2-1:** Garantizamos que ante cualquier fallo crítico o secuestro de datos, tu empresa pueda reanudar la operativa en minutos.
 
 > 💡 **Accede aquí:** [Guía de Hardening MFA Obligatorio en Servidores](/guias/implementar-mfa-obligatorio-servidor-ssh/) (*Asegura tus accesos críticos frente a vectores de ataque automatizados*).

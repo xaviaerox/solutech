@@ -1,5 +1,6 @@
 ---
 title: "Ataques DDoS en Q3: el impacto del micro-sabotaje de red en la continuidad de negocio"
+seo_title: "DDoS en el tercer trimestre: micro-sabotajes"
 date: "2026-10-31T14:57:50+02:00"
 slug: "ataques-ddos-q3-cloudflare-micro-sabotaje-red-pymes"
 description: "Cloudflare registra 18,2 millones de ataques DDoS en Q3. El auge de las ráfagas cortas y la amplificación DNS amenaza la operatividad de las Pymes."

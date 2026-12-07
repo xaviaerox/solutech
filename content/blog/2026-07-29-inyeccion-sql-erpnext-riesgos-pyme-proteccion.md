@@ -1,5 +1,6 @@
 ---
 title: "Inyección SQL en ERPNext: Anatomía de la Exfiltración de Bases de Datos Corporativas"
+seo_title: "Inyección SQL en ERPNext: riesgos y protección"
 date: 2026-07-29T11:19:46+02:00
 slug: "inyeccion-sql-erpnext-riesgos-pyme-proteccion"
 description: "Análisis del fallo de sanitización en ERPNext, técnicas de inyección SQL a través de la API REST y directivas de mitigación en entornos productivos."

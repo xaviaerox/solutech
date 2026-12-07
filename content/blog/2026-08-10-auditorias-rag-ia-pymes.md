@@ -1,5 +1,6 @@
 ---
 title: "Auditorías RAG para Pymes: Cómo Conectar la Inteligencia Artificial a los Datos Reales de tu Empresa sin Riesgos"
+seo_title: "Auditorías RAG: IA con tus datos y sin riesgos"
 date: 2026-08-10T11:00:00+02:00
 slug: "auditorias-rag-ia-pymes"
 description: "Descubre cómo la tecnología RAG (Generación Aumentada por Recuperación) permite a las Pymes en Almería y Murcia consultar su base de conocimiento interna con IA, sin alucinaciones y con total privacidad de datos."

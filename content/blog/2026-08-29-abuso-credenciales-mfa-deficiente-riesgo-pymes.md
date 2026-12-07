@@ -1,5 +1,6 @@
 ---
 title: "Abuso de Credenciales y MFA Deficiente: La Brecha Invisible que Amenaza la Seguridad Corporativa"
+seo_title: "Credenciales robadas y MFA débil: la brecha"
 date: "2026-08-29T16:08:06+02:00"
 slug: "abuso-credenciales-mfa-deficiente-riesgo-pymes"
 description: "El reciclaje de contraseñas y la falta de autenticación multifactor estricta abren la puerta al secuestro de redes corporativas en Pymes."
@@ -54,7 +55,7 @@ Las consecuencias de este vector de ataque para una Pyme de entre 10 y 200 emple
 
 > ⚠️ **Advertencia de Cumplimiento:** Bajo el Marco Regulatorio del RGPD y la Directiva NIS2, el uso de contraseñas simples sin controles de acceso reforzados puede considerarse una negligencia en la custodia de datos personales. Las sanciones económicas pueden alcanzar hasta 20 millones de euros o el 4% del volumen de negocio anual, además de exigir responsabilidad a los administradores.
 
-A nivel operativo, una intrusión por credenciales comprometidas suele traducirse en la congelación de los sistemas de facturación y producción durante un promedio de 5 a 12 días. El coste directo de recuperación de datos e inactividad supera con frecuencia los 18.000 euros en pequeñas empresas. En casos extremos de suplantación avanzada, la intrusión puede derivar en fraudes financieros de gran escala, como ilustra el caso donde [un CFO autorizó una transferencia de 580.000€ tras una videollamada suplantada con Deepfake](/blog/deepfake-fraude-ceo-empresas-2026/).
+A nivel operativo, una intrusión por credenciales comprometidas suele traducirse en la congelación de los sistemas de facturación y producción durante un promedio de 5 a 12 días. El coste directo de recuperación de datos e inactividad supera con frecuencia los 18.000 euros en pequeñas empresas. En casos extremos de suplantación avanzada, la intrusión puede derivar en fraudes financieros de gran escala.
 
 ## Plan de Mitigación y Hardening
 
@@ -69,7 +70,7 @@ Para neutralizar este vector de ataque, la dirección técnica de la Pyme debe a
 
 En Solutech abordamos la seguridad de la Pyme mediante una estrategia de Gestión Informática Continua enfocada en la protección proactiva de la identidad corporativa.
 
-- **SOC y EDR Gestionado 24/7:** Monitorizamos de forma continua el comportamiento de las identidades en la red. Si una credencial legítima inicia sesión desde una ubicación anómala o realiza descargas masivas no habituales, el sistema aísla el dispositivo e interrumpe el acceso automáticamente.
+- **Protección gestionada (EDR):** Monitorizamos de forma continua el comportamiento de las identidades en la red. Si una credencial legítima inicia sesión desde una ubicación anómala o realiza descargas masivas no habituales, el sistema aísla el dispositivo e interrumpe el acceso automáticamente.
 - **Auditoría de Credenciales Expuestas:** Vigilamos fuentes de datos de la Dark Web para detectar direcciones de correo corporativo y contraseñas filtradas antes de que puedan ser utilizadas por cibercriminales.
 - **Implementación Zero-Trust y SSO:** Diseñamos y configuramos arquitecturas de autenticación unificada, asegurando que ningún usuario ni dispositivo obtenga acceso a los recursos de la empresa sin una validación rigurosa previa.
 

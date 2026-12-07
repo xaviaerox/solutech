@@ -1,9 +1,10 @@
 ---
 title: "Implementación de MFA Obligatorio en Servidores SSH: Guía de Hardening con Google Authenticator y FIDO2"
+seo_title: "Guía: MFA obligatorio en servidores SSH"
 date: 2024-07-30T00:00:00+02:00
 slug: "implementar-mfa-obligatorio-servidor-ssh"
 description: "Tutorial técnico paso a paso para configurar autenticación de doble factor obligatoria en OpenSSH mediante PAM, protegiendo accesos root contra ataques de fuerza bruta."
-categories: ["Ciberseguridad", "Servidores Linux"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["MFA obligatorio en servidor SSH", "seguridad SSH Pymes", "autenticación multifactor Linux", "proteger acceso remoto", "ciberseguridad servidores", "PAM Google Authenticator"]
 image: "images/blog-implementar-mfa-obligatorio-servidor-ssh.jpg"
 aliases:

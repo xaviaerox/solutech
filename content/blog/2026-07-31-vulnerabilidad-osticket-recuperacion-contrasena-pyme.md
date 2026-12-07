@@ -1,9 +1,10 @@
 ---
 title: "Fallo en Recuperación de Contraseñas de osTicket: Riesgo de Secuestro de Cuentas de Soporte"
+seo_title: "osTicket: fallo en la recuperación de contraseñas"
 date: 2026-07-31T11:25:42+02:00
 slug: "vulnerabilidad-osticket-recuperacion-contrasena-pyme"
 description: "Cómo una debilidad en el token de restablecimiento de osTicket permite a atacantes tomar el control de tickets confidenciales de clientes."
-categories: ["Ciberseguridad", "Soporte Informático"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["osTicket", "seguridad pyme", "recuperación contraseña", "vulnerabilidad", "ciberseguridad almería", "soporte informático murcia"]
 image: "images/news-vulnerabilidad-osticket-recuperacion-contrasena-pyme.jpg"
 draft: false

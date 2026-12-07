@@ -1,5 +1,6 @@
 ---
 title: "Ataques de Envenenamiento de Memoria en Agentes de IA: Riesgos para Bases de Conocimiento Corporativas"
+seo_title: "Envenenamiento de memoria en agentes de IA"
 date: 2026-06-23T00:10:30+02:00
 slug: "envenenamiento-memoria-ia-seguridad"
 description: "Cómo los atacantes manipulan la memoria contextual y embeddings de modelos de lenguaje empresariales mediante inyecciones indirectas."

@@ -1,9 +1,10 @@
 ---
 title: "La Ciberseguridad Post-Cuántica: Por qué las Pymes deben prepararse hoy"
+seo_title: "Criptografía poscuántica: prepara tu pyme"
 date: 2026-07-01T11:56:30+02:00
 slug: "ciberseguridad-post-cuantica-pymes-preparacion"
 description: "La computación cuántica amenaza el cifrado actual. Descubre cómo la criptografía post-cuántica protege la continuidad de tu negocio a largo plazo."
-categories: ["Ciberseguridad", "Estrategia IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["ciberseguridad", "computación cuántica", "criptografía post-cuántica", "protección de datos", "pymes"]
 image: "images/news-ciberseguridad-post-cuantica-pymes-preparacion.jpg"
 business_impact: "La falta de preparación ante la computación cuántica pone en riesgo la confidencialidad de datos históricos, permitiendo que atacantes descifren información sensible capturada hoy en el futuro."

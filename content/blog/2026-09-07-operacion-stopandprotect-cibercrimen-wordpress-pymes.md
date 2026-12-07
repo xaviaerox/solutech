@@ -1,5 +1,6 @@
 ---
 title: "Operación StopAndProtect: Cómo el Cibercrimen Explotó 2.000 Sitios WordPress y Qué Significa para tu Pyme"
+seo_title: "StopAndProtect: 2.000 webs WordPress atacadas"
 date: "2026-09-07T14:42:14+02:00"
 slug: "operacion-stopandprotect-cibercrimen-wordpress-pymes"
 description: "Descubre cómo una red global de cibercrimen usó miles de sitios WordPress vulnerables y los riesgos para tu Pyme. Análisis de Check Point y medidas de protección."

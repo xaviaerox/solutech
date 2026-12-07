@@ -1,5 +1,6 @@
 ---
 title: "Exposición de Datos en OCS Inventory: Cómo Neutralizar la Inclusión Local de Archivos (LFI)"
+seo_title: "OCS Inventory: fallo de inclusión de archivos"
 date: 2026-07-25T10:23:14+02:00
 slug: "vulnerabilidad-ocs-inventory-pyme-ciberseguridad"
 description: "Análisis de la vulnerabilidad LFI en el gestor de inventario OCS y medidas de mitigación para servidores de monitorización internos en redes Pyme."

@@ -1,5 +1,6 @@
 ---
 title: "La fuga silenciosa de la IA: por qué auditar los prompts ya no evita la exposición de datos"
+seo_title: "La fuga silenciosa de datos por la IA"
 date: "2026-11-19T17:55:45+02:00"
 slug: "fuga-silenciosa-ia-fuga-datos-downstream-pymes"
 description: "El riesgo en IA generativa se traslada a las respuestas. Descubra cómo las arquitecturas RAG y MCP pueden exponer información confidencial en su Pyme."

@@ -1,9 +1,10 @@
 ---
 title: "Informe CISO 2026: La brecha oculta del 79% en el factor humano y la fuga silenciosa por IA"
+seo_title: "Informe CISO 2026: factor humano y fugas por IA"
 date: "2026-09-11T13:11:03+02:00"
 slug: "informe-ciso-2026-factor-humano-ia-fuga-datos"
 description: "El 79% de los directivos de seguridad señala al factor humano como su mayor riesgo. Analizamos el impacto de la IA generativa y la fuga por ex-empleados en Pymes."
-categories: ["Ciberseguridad", "Estrategia IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["informe ciso 2026", "fuga de datos ia", "riesgo humano ciberseguridad", "seguridad copilots pymes", "ciberseguridad murcia almeria"]
 business_impact: "El 42% de las organizaciones en España ha sufrido este año una pérdida de datos de impacto directo en su cuenta de resultados; en el 100% de los casos hubo participación de empleados salientes."
 image: "images/news-informe-ciso-2026-factor-humano-ia-fuga-datos.jpg"

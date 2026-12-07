@@ -1,5 +1,6 @@
 ---
 title: "Agentes de IA y Correo Electrónico: Blindando la Salida de Datos en su Pyme"
+seo_title: "Agentes de IA y correo: controla la salida de datos"
 date: "2026-09-15T14:06:09+02:00"
 slug: "agentes-ia-correo-electronico-seguridad-pymes"
 description: "Descubra cómo los agentes de IA amplían los riesgos del correo electrónico para su Pyme y las estrategias clave para proteger la información sensible."

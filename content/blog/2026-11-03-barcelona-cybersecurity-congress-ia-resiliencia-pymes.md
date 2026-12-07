@@ -1,9 +1,10 @@
 ---
 title: "IA, Cadenas de Suministro y MFA: Las Claves del Barcelona Cybersecurity Congress para la Pyme"
+seo_title: "Barcelona Cybersecurity Congress: claves"
 date: "2026-11-03T16:47:41+02:00"
 slug: "barcelona-cybersecurity-congress-ia-resiliencia-pymes"
 description: "Análisis técnico del Barcelona Cybersecurity Congress 2026: el impacto de la IA ofensiva, riesgos en la cadena de suministro y medidas tácticas para Pymes."
-categories: ["Ciberseguridad", "Estrategia IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["Barcelona Cybersecurity Congress", "Ciberseguridad Pymes", "IA en ciberseguridad", "Resiliencia cadena de suministro", "INCIBE incidentes 2025"]
 business_impact: "Un incremento del 26% en cibercrisis corporativas exige adaptar la protección perimetral y la gestión de identidades frente a vectores automatizados por IA."
 image: "images/news-barcelona-cybersecurity-congress-ia-resiliencia-pymes.jpg"
@@ -74,7 +75,7 @@ Para neutralizar la exposición ante estos escenarios sin comprometer la agilida
 2. **Implementación de MFA resistente al phishing:** Exigir autenticación multifactor basada en claves de seguridad físicas o tokens de aplicación en todos los accesos a correo electrónico, ERP y sistemas de almacenamiento en la nube.
 3. **Inmutabilidad y verificación del respaldo:** Garantizar que las copias de seguridad se ejecuten en almacenamiento cifrado y no modificable, con aislamiento frente a la red local para impedir su borrado en caso de infección por ransomware.
 
-El modelo de soporte gestionado (MSP) permite integrar estas capas de protección mediante monitorización proactiva 24/7, garantizando que los incidentes de seguridad sean contenidos de forma automática antes de que afecten a la facturación o a la continuidad de la empresa.
+El modelo de soporte gestionado (MSP) permite integrar estas capas de protección mediante monitorización proactiva, garantizando que los incidentes de seguridad sean contenidos de forma automática antes de que afecten a la facturación o a la continuidad de la empresa.
 
 > 💡 **Accede aquí:** [La IA ya interviene en todas las fases del ciberataque](/blog/ia-interviene-todas-fases-ciberataque-pyme-preparada/) (*Descubre cómo evaluar la exposición de tu empresa ante ataques automatizados*).
 

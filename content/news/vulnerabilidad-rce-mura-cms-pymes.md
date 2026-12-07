@@ -1,5 +1,6 @@
 ---
 title: "Ejecución Remota de Código (RCE) en Mura CMS: Procedimiento de Parcheo y Aislamiento"
+seo_title: "Ejecución remota de código en Mura CMS"
 date: 2026-07-13T11:56:32+02:00
 slug: "vulnerabilidad-rce-mura-cms-pymes"
 description: "Detalles técnicos del fallo RCE en portales Mura CMS y protocolo de respuesta para verificar la integridad del servidor web tras la publicación del parche."
@@ -69,7 +70,7 @@ Protegerse de este tipo de vulnerabilidades requiere una estrategia proactiva:
 3.  **WAF (Web Application Firewall):** Implemente un firewall de aplicaciones web para filtrar tráfico malicioso antes de que llegue a su CMS.
 4.  **Copias de seguridad inmutables:** Asegure que tiene copias de seguridad de su web y base de datos, cifradas y con políticas de inmutabilidad, para una recuperación rápida en caso de incidente.
 5.  **Gestión de accesos:** Revise los permisos de usuario en su CMS y asegúrese de que se utiliza una bóveda corporativa de credenciales para proteger las contraseñas.
-6.  **Partner tecnológico:** Considere trabajar con un partner tecnológico como Solutech. Nosotros nos encargamos de la monitorización 24/7, las actualizaciones y la ciberseguridad preventiva de su infraestructura.
+6.  **Partner tecnológico:** Considere trabajar con un partner tecnológico como Solutech. Nosotros nos encargamos de la monitorización, las actualizaciones y la ciberseguridad preventiva de su infraestructura.
 
 ## Conclusión
 La ciberseguridad no es un gasto, sino una inversión esencial para la continuidad de su negocio. Vulnerabilidades como la de Mura CMS demuestran la necesidad de una gestión informática proactiva y experta. No espere a ser el próximo titular.

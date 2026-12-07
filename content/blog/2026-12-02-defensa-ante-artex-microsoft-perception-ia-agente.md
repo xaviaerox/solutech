@@ -1,5 +1,6 @@
 ---
 title: "IA contra IA: cómo combatir la amenaza de ARTEX y los ataques autónomos a velocidad de máquina"
+seo_title: "IA contra IA: cómo frenar a ARTEX"
 date: "2026-12-02T06:27:43+02:00"
 slug: "defensa-ante-artex-microsoft-perception-ia-agente"
 description: "Análisis técnico de ARTEX, el framework de IA agente usado por ciberdelincuentes, y cómo la automatización multi-agente permite mitigar riesgos a velocidad de máquina."

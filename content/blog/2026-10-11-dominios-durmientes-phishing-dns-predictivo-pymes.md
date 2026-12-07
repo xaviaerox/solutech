@@ -1,9 +1,10 @@
 ---
 title: "Dominios durmientes y DNS predictivo: cómo los ciberdelincuentes evaden los filtros tradicionales"
+seo_title: "Dominios durmientes: phishing que esquiva filtros"
 date: "2026-10-11T15:17:15+02:00"
 slug: "dominios-durmientes-phishing-dns-predictivo-pymes"
 description: "Análisis de campañas con dominios .cyou activados semanas después de su detección DNS y cómo proteger la navegación corporativa de tu Pyme."
-categories: ["Ciberseguridad", "Ciberamenazas"]
+categories: ["Ciberseguridad"]
 keywords: ["phishing DNS", "dominios durmientes", "seguridad informatica Pymes", "ciberseguridad Murcia", "evasion de filtros reputacionales"]
 business_impact: "Riesgo de robo masivo de credenciales corporativas y datos de pago mediante extensiones maliciosas instaladas por empleados al suplantar proveedores habituales."
 image: "images/news-dominios-durmientes-phishing-dns-predictivo-pymes.jpg"

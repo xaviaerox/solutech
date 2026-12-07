@@ -1,9 +1,10 @@
 ---
 title: "Alerta Crítica: Múltiples Vulnerabilidades en WordPress Afectan a Pymes en Almería y Murcia"
+seo_title: "Alerta WordPress (agosto 2026) para pymes"
 date: 2026-08-07T09:55:32+02:00
 slug: "alerta-wordpress-agosto-2026-pymes"
 description: "INCIBE alerta sobre nuevas vulnerabilidades en WordPress. Proteja su web y datos empresariales en Almería y Murcia con Solutech."
-categories: ["Ciberseguridad", "Soporte Informático", "Productividad"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["vulnerabilidades WordPress", "seguridad web Pymes", "ciberseguridad Almería", "ciberseguridad Murcia", "actualización WordPress", "protección web"]
 image: "images/news-alerta-wordpress-agosto-2026-pymes.jpg"
 draft: false
@@ -84,7 +85,7 @@ Otras acciones clave incluyen:
 *   **Contraseñas robustas y MFA:** Implemente políticas de contraseñas fuertes y autenticación multifactor (MFA) para todos los usuarios.
 *   **Auditoría de plugins y temas:** Elimine cualquier plugin o tema que no utilice o que provenga de fuentes no fiables.
 *   **Firewall de Aplicación Web (WAF):** Considere la implementación de un WAF para añadir una capa extra de protección.
-*   **Monitorización continua:** Un partner tecnológico puede monitorizar su web 24/7 para detectar y responder a amenazas.
+*   **Monitorización continua:** Un partner tecnológico puede monitorizar su web de forma continua para detectar y responder a amenazas.
 
 ## Conclusión
 Las vulnerabilidades en WordPress son una realidad constante, pero no tienen por qué ser una amenaza para su Pyme.

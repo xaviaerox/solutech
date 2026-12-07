@@ -1,9 +1,10 @@
 ---
 title: "Contraseñas robadas y VPN expuestas: anatomía del acceso no autorizado en Pymes"
+seo_title: "Contraseñas robadas y VPN expuestas en pymes"
 date: "2026-09-05T12:17:47+02:00"
 slug: "contrasenas-robadas-vpn-expuestas-acceso-no-autorizado-pymes"
 description: "Analizamos cómo los ciberdelincuentes explotan vulnerabilidades en VPNs como GlobalProtect y realizan credential stuffing para acceder a redes corporativas."
-categories: ["Ciberseguridad", "Soporte IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["seguridad VPN", "credential stuffing", "CVE-2026-0257", "ciberseguridad pymes", "hardening acceso remoto"]
 business_impact: "Un acceso VPN no detectado permite la exfiltración silenciosa de datos corporativos y la interrupción total de la actividad mediante ransomware."
 image: "images/news-contrasenas-robadas-vpn-expuestas-acceso-no-autorizado-pymes.jpg"
@@ -69,7 +70,7 @@ Para mitigar la exposición ante campañas de escaneo masivo y ataques de fuerza
 2. **Implementación estricta de MFA:** Exigir autenticación multifactor basada en aplicaciones de autenticación o claves físicas FIDO2 para todas las conexiones VPN. Desactivar la autenticación por SMS.
 3. **Control de software de gestión remota:** Inventariar los ejecutables de asistencia remota autorizados y bloquear la ejecución de agentes desatendidos no catalogados mediante políticas de control de aplicaciones.
 4. **Adopción de una bóveda corporativa de credenciales:** Centralizar y auditar el uso de contraseñas mediante un gestor de identidades con cifrado de conocimiento cero (*Zero-Knowledge*), eliminando el almacenamiento de claves en navegadores web.
-5. **Supervisión continua desde un SOC gestionado:** Delegar la monitorización 24/7 en un Proveedor de Servicios Gestionados (MSP) para detectar comportamientos anómalos, como inicios de sesión VPN desde ubicaciones geográficas imposibles o tráfico saliente inusual hacia servidores externos.
+5. **Supervisión continua desde un SOC gestionado:** Delegar la monitorización continua en un Proveedor de Servicios Gestionados (MSP) para detectar comportamientos anómalos, como inicios de sesión VPN desde ubicaciones geográficas imposibles o tráfico saliente inusual hacia servidores externos.
 
 > 💡 **Accede aquí:** [Guía práctica para implementar MFA obligatorio](/guias/implementar-mfa-obligatorio-servidor-ssh) (*Protege tus accesos administrativos y servidores contra robos de identidad*).
 

@@ -1,9 +1,10 @@
 ---
 title: "Campaña de Phishing con Node.js en el Sector Turístico: Vector de Persistencia y Detección"
+seo_title: "Phishing con Node.js contra hoteles"
 date: 2026-06-27T10:54:51+02:00
 slug: "campana-phishing-fotos-hoteles-node-js"
 description: "Cómo los atacantes despliegan payloads en Node.js mediante falsos correos de huéspedes y cómo blindar las terminales de recepción en el sector hotelero."
-categories: ["Ciberseguridad", "Soporte IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["ciberseguridad hoteles", "phishing sector turístico", "seguridad informática Almería", "soporte informático Murcia"]
 image: "images/news-campana-phishing-fotos-hoteles-node-js.jpg"
 draft: false

@@ -1,5 +1,6 @@
 ---
 title: "Cross-Site Scripting (XSS) Almacenado en TastyIgniter: Peligro de Robo de Sesiones en Hostelería"
+seo_title: "XSS en TastyIgniter: riesgo para la hostelería"
 date: 2026-07-27T12:16:27+02:00
 slug: "xss-tastyigniter-media-manager-pymes"
 description: "Disección técnica de la vulnerabilidad XSS en el gestor de medios de TastyIgniter y cómo evitar la inyección de scripts en pasarelas de pedidos."
@@ -84,4 +85,4 @@ Un ataque XSS almacenado ocurre cuando un atacante inyecta código malicioso dir
 Debe consultar la documentación oficial de TastyIgniter o los avisos de seguridad de INCIBE-CERT. La mejor práctica es mantener siempre su software actualizado a la última versión, ya que estas suelen incluir parches para vulnerabilidades conocidas.
 
 ### ¿Qué medidas preventivas puede tomar Solutech para proteger mi aplicación web?
-Solutech implementa soluciones de seguridad perimetral como WAFs, realiza auditorías de seguridad periódicas, gestiona la aplicación de parches y ofrece monitorización 24/7 para detectar y mitigar amenazas como el XSS antes de que afecten a su operativa.
+Solutech implementa soluciones de seguridad perimetral como WAFs, realiza auditorías de seguridad periódicas, gestiona la aplicación de parches y ofrece monitorización continua para detectar y mitigar amenazas como el XSS antes de que afecten a su operativa.

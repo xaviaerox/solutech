@@ -3,7 +3,7 @@ title: "Glosario: Los 120 Códigos Secretos para Claude"
 date: 2026-05-16T02:32:00+02:00
 slug: "glosario-120-codigos"
 description: "La lista completa de Behavior Triggers para transformar el comportamiento de Claude al instante."
-categories: ["Recursos", "IA Aplicada"]
+categories: ["Guías", "Inteligencia Artificial"]
 image: "images/blog-glosario.png"
 draft: false
 ---

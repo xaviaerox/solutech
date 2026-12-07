@@ -1,9 +1,10 @@
 ---
 title: "Múltiples Vulnerabilidades en WordPress: Proteja su Pyme en Almería y Murcia"
+seo_title: "Vulnerabilidades en WordPress: protege tu web"
 date: 2026-07-21T11:02:28+02:00
 slug: "vulnerabilidades-wordpress-pymes-almeria-murcia"
 description: "Descubra las últimas vulnerabilidades en WordPress y cómo afectan a su Pyme. Solutech le guía para proteger su web y evitar riesgos operativos."
-categories: ["Ciberseguridad", "WordPress", "Pymes"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["vulnerabilidades WordPress", "seguridad web Pymes", "actualizar WordPress", "ciberseguridad Almería", "ciberseguridad Murcia", "protección web"]
 image: "images/news-vulnerabilidades-wordpress-pymes-almeria-murcia.jpg"
 draft: false

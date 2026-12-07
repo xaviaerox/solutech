@@ -1,5 +1,6 @@
 ---
 title: "IA en la Industria: El Doble Filo de la Innovación y la Ciberseguridad para Pymes"
+seo_title: "IA en la industria: innovación y ciberseguridad"
 date: "2026-10-05T17:44:32+02:00"
 slug: "ia-industria-innovacion-ciberseguridad-pymes"
 description: "La IA transforma la industria, pero introduce nuevos riesgos. Analizamos cómo las Pymes pueden asegurar sus sistemas y datos frente a las amenazas emergentes."
@@ -75,7 +76,7 @@ La gobernanza de la IA implica establecer marcos éticos, legales y de seguridad
 
 ## Solutech: Su Partner Estratégico en la Era de la IA Industrial
 
-En Solutech, entendemos que la adopción de la IA es una ventaja competitiva, pero solo si se realiza de forma segura. Ofrecemos consultoría especializada para Pymes en Almería y Murcia, ayudándoles a diseñar e implementar estrategias de IA que no comprometan su ciberseguridad. Desde auditorías de identidad hasta la implementación de un SOC gestionado 24/7, garantizamos que su infraestructura de IA esté protegida.
+En Solutech, entendemos que la adopción de la IA es una ventaja competitiva, pero solo si se realiza de forma segura. Ofrecemos consultoría especializada para Pymes en Almería y Murcia, ayudándoles a diseñar e implementar estrategias de IA que no comprometan su ciberseguridad. Desde auditorías de identidad hasta la implementación de monitorización gestionada, garantizamos que su infraestructura de IA esté protegida.
 
 > 💡 **Proteja sus accesos:** [Guía para implementar MFA obligatorio en su servidor SSH](/guias/implementar-mfa-obligatorio-servidor-ssh) (*Un paso esencial para la seguridad de su infraestructura*).
 

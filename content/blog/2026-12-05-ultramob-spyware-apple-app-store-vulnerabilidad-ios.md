@@ -1,5 +1,6 @@
 ---
 title: "Spyware UltraMob en la App Store de Apple: Cómo el malware comercial evadió el control oficial durante 6 meses"
+seo_title: "Spyware UltraMob en la App Store de Apple"
 date: "2026-12-05T17:41:43+02:00"
 slug: "ultramob-spyware-apple-app-store-vulnerabilidad-ios"
 description: "Análisis técnico de UltraMob: el spyware comercial italiano que burló la revisión de Apple usando Atajos de iOS, un escape de Sandbox y falsas pruebas de cobertura."

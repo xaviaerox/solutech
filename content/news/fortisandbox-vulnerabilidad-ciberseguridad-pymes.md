@@ -1,9 +1,10 @@
 ---
 title: "Vulnerabilidad Crítica en FortiSandbox: Análisis del Fallo de Aislamiento y Medidas de Contención"
+seo_title: "Vulnerabilidad crítica en FortiSandbox"
 date: 2026-07-09T11:52:17+02:00
 slug: "fortisandbox-vulnerabilidad-ciberseguridad-pymes"
 description: "Evaluación de la vulnerabilidad en appliances FortiSandbox y recomendaciones de configuración para evitar evasión de análisis en perímetros corporativos."
-categories: ["Ciberseguridad", "Vulnerabilidades", "Fortinet"]
+categories: ["Ciberseguridad", "Vulnerabilidades"]
 keywords: ["FortiSandbox vulnerabilidad", "ciberseguridad Pymes", "seguridad Fortinet", "protección malware", "INCIBE-CERT", "Almería", "Murcia"]
 image: "images/news-fortisandbox-vulnerabilidad-ciberseguridad-pymes.jpg"
 draft: false

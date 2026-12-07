@@ -1,9 +1,10 @@
 ---
 title: "Boletín de Seguridad Oracle: Análisis de Parches Críticos y Hardening en Bases de Datos"
+seo_title: "Boletín de seguridad de Oracle (julio 2026)"
 date: 2026-07-23T11:05:17+02:00
 slug: "boletin-seguridad-oracle-julio-2026-pymes"
 description: "Análisis técnico de las vulnerabilidades críticas en Oracle Database y WebLogic. Guía de aplicación de parches y mitigación de exposición en entornos Pyme."
-categories: ["Ciberseguridad", "Actualidad", "Vulnerabilidades"]
+categories: ["Ciberseguridad", "Noticias", "Vulnerabilidades"]
 keywords: ["seguridad Oracle", "vulnerabilidades Pyme", "parches de seguridad", "ciberseguridad empresarial", "Oracle Critical Patch Update"]
 image: "images/news-boletin-seguridad-oracle-julio-2026-pymes.jpg"
 draft: false

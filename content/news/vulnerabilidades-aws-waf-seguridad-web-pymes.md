@@ -1,9 +1,10 @@
 ---
 title: "Evasión de Reglas en AWS WAF: Hardening de Filtros Web y Protección contra Inyecciones HTTP"
+seo_title: "AWS WAF: evasión de reglas y cómo evitarla"
 date: 2026-07-11T10:10:59+02:00
 slug: "vulnerabilidades-aws-waf-seguridad-web-pymes"
 description: "Cómo auditar y reforzar las reglas gestionadas de AWS WAF para evitar técnicas avanzadas de ofuscación de payloads dirigidas a aplicaciones de comercio electrónico."
-categories: ["Ciberseguridad", "Protección Web"]
+categories: ["Ciberseguridad"]
 keywords: ["vulnerabilidades AWS WAF", "seguridad web Pymes", "ciberseguridad Almería Murcia", "protección aplicaciones web", "ataques web"]
 image: "images/news-vulnerabilidades-aws-waf-seguridad-web-pymes.jpg"
 draft: false

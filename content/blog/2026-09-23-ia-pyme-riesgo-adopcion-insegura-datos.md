@@ -1,5 +1,6 @@
 ---
 title: "IA en la Pyme: El Riesgo de la Adopción Insegura y Cómo Proteger sus Datos"
+seo_title: "IA en la pyme: el riesgo de adoptarla mal"
 date: "2026-09-23T14:30:54+02:00"
 slug: "ia-pyme-riesgo-adopcion-insegura-datos"
 description: "Casi la mitad de los líderes de TI no están listos para la IA. Descubra los riesgos de la IA en la Pyme y cómo implementar una gobernanza segura para proteger sus datos."

@@ -1,5 +1,6 @@
 ---
 title: "Vulnerabilidad Path Traversal en Adobe ColdFusion: Diagnóstico y Hardening de Servidores Web"
+seo_title: "Path traversal en Adobe ColdFusion"
 date: 2026-07-07T11:43:06+02:00
 slug: "vulnerabilidad-coldfusion-path-traversal-pyme-riesgo"
 description: "Examen técnico del fallo de salto de directorio en ColdFusion y procedimientos inmediatos de bloqueo mediante WAF y permisos mínimos en el sistema de archivos."

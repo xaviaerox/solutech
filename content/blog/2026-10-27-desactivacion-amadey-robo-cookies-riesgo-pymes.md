@@ -1,5 +1,6 @@
 ---
 title: "La desactivación masiva de Amadey: cómo el robo de cookies expone a las Pymes tras el fin de una botnet"
+seo_title: "Cae la botnet Amadey: el robo de cookies sigue"
 date: "2026-10-27T15:04:52+02:00"
 slug: "desactivacion-amadey-robo-cookies-riesgo-pymes"
 description: "El ASD de Australia neutraliza 180.000 equipos infectados por Amadey. Analizamos el impacto de este infostealer y cómo proteger los accesos corporativos."

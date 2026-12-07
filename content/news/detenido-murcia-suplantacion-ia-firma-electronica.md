@@ -1,5 +1,6 @@
 ---
 title: "Fraude de Identidad con IA en Murcia: Cómo un Deepfake Burló la Verificación de Firma Digital"
+seo_title: "Deepfake para obtener firmas digitales en Murcia"
 date: 2026-08-12T15:10:00+02:00
 slug: "detenido-murcia-suplantacion-ia-firma-electronica"
 description: "Crónica del caso judicial donde un atacante utilizó clonación facial en tiempo real para obtener certificados digitales, y cómo blindar los procesos de validación biométrica."

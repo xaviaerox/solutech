@@ -1,9 +1,10 @@
 ---
 title: "IA y Privacidad de Datos: Los Riesgos Ocultos para su Pyme y Cómo Protegerse"
+seo_title: "IA y privacidad: riesgos ocultos para tu pyme"
 date: 2026-08-25T09:29:32+02:00
 slug: "ia-privacidad-datos-riesgos-pyme"
 description: "Descubra los riesgos de privacidad de datos que la IA introduce en su Pyme y cómo Solutech le ayuda a proteger su información crítica."
-categories: ["Ciberseguridad", "Inteligencia Artificial", "Privacidad de Datos"]
+categories: ["Ciberseguridad", "Inteligencia Artificial", "Protección de Datos"]
 keywords: ["privacidad de datos IA", "riesgos IA pymes", "ciberseguridad IA", "protección datos empresa", "ChatGPT empresa"]
 image: "images/news-ia-privacidad-datos-riesgos-pyme.jpg"
 draft: false

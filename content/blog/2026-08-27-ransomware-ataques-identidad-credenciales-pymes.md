@@ -1,5 +1,6 @@
 ---
 title: "El 85% del ransomware empieza con una contraseña robada: lecciones de seguridad para Pymes y organizaciones"
+seo_title: "El ransomware empieza con una contraseña robada"
 date: 2026-08-27T20:44:51+02:00
 slug: "ransomware-ataques-identidad-credenciales-pymes"
 description: "El 85% de los ataques de ransomware se originan en el robo de credenciales. Analizamos su impacto económico y cómo blindar los accesos de tu Pyme."

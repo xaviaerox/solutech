@@ -6,7 +6,7 @@ description: "Análisis cronológico de la infección por BlackByte en un entorn
 categories: ["Ciberseguridad", "Casos Reales"]
 keywords: ["ransomware BlackByte", "ciberseguridad Murcia", "seguridad informática clínicas", "copias de seguridad inmutables"]
 image: "images/news-ransomware-blackbyte-clinica-murcia.jpg"
-draft: false
+draft: true
 business_impact: "El secuestro de expedientes médicos paraliza por completo la actividad de una clínica, impidiendo la atención a pacientes y exponiendo al negocio a sanciones graves por pérdida de datos confidenciales."
 ---
 
@@ -105,4 +105,4 @@ Es un tipo de malware que cifra los archivos de un sistema y exige un pago en cr
 No se recomienda. Pagar financia a los criminales, no asegura la devolución de los datos y te convierte en un objetivo para futuros ataques.
 
 ### ¿Cómo protege Solutech a mi clínica o empresa?
-Implementamos una gestión informática continua con monitorización 24/7, copias de seguridad inmutables y auditorías de seguridad para neutralizar amenazas antes de que actúen.
+Implementamos una gestión informática continua con monitorización continua, copias de seguridad inmutables y auditorías de seguridad para neutralizar amenazas antes de que actúen.

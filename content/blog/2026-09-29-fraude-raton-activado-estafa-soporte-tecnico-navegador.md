@@ -1,9 +1,10 @@
 ---
 title: "Fraude del 'Ratón Activado': La Estafa de Soporte Técnico que Bloquea su Navegador"
+seo_title: "Estafa del 'ratón activado' en el navegador"
 date: "2026-09-29T15:18:10+02:00"
 slug: "fraude-raton-activado-estafa-soporte-tecnico-navegador"
 description: "Descubra cómo una estafa de soporte técnico simula el bloqueo de su navegador al mover el ratón, afectando a Pymes y cómo protegerse."
-categories: ["Ciberseguridad", "Ingeniería Social"]
+categories: ["Ciberseguridad", "Fraude y Phishing"]
 keywords: ["fraude soporte técnico", "estafa navegador", "phishing pymes", "ciberseguridad almería", "ciberseguridad murcia", "ingeniería social"]
 business_impact: "Este fraude puede paralizar la operativa de una Pyme, generar costes por falsas asistencias y comprometer datos sensibles si los empleados caen en la trampa."
 image: "images/news-fraude-raton-activado-estafa-soporte-tecnico-navegador.jpg"

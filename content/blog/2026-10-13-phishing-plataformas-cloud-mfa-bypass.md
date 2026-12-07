@@ -1,9 +1,10 @@
 ---
 title: "Phishing Avanzado: Cómo los Ciberdelincuentes Usan Plataformas Cloud Legítimas para Eludir el MFA"
+seo_title: "Phishing en plataformas cloud que elude el MFA"
 date: "2026-10-13T16:40:49+02:00"
 slug: "phishing-plataformas-cloud-mfa-bypass"
 description: "Descubre cómo los ciberdelincuentes explotan servicios cloud como Cloudflare Workers para lanzar ataques de phishing sofisticados que eluden la autenticación multifactor (MFA) y roban credenciales. Protege tu Pyme."
-categories: ["Ciberseguridad", "Phishing"]
+categories: ["Ciberseguridad", "Fraude y Phishing"]
 keywords: ["phishing avanzado", "seguridad cloud", "mfa bypass", "ataques pymes", "ciberseguridad almería", "solutech"]
 business_impact: "La explotación de plataformas cloud legítimas para phishing representa un riesgo crítico de robo de credenciales y bypass de MFA, amenazando la continuidad operativa y la seguridad de datos de cualquier Pyme."
 image: "images/news-phishing-plataformas-cloud-mfa-bypass.jpg"
@@ -79,7 +80,7 @@ Protegerse contra este tipo de phishing avanzado requiere una estrategia multifa
 *   **Auditorías de Seguridad Periódicas:** Revise regularmente la configuración de seguridad de sus servicios cloud y sistemas de identidad para detectar posibles brechas o configuraciones vulnerables.
 *   **Hardening de Microsoft 365:** Configure políticas de acceso condicional y monitoreo de actividad sospechosa en su entorno de Microsoft 365.
 
-En Solutech, ofrecemos un enfoque de ciberseguridad gestionada que incluye monitorización 24/7, formación de usuarios y la implementación de soluciones avanzadas para proteger a su Pyme de amenazas como el phishing multifase. Nuestro objetivo es ser su partner tecnológico de confianza en Almería y Murcia.
+En Solutech, ofrecemos un enfoque de ciberseguridad gestionada que incluye monitorización continua, formación de usuarios y la implementación de soluciones avanzadas para proteger a su Pyme de amenazas como el phishing multifase. Nuestro objetivo es ser su partner tecnológico de confianza en Almería y Murcia.
 
 > 💡 **Profundiza en tu seguridad:** [Guía para Implementar MFA Obligatorio en Servidores SSH](/guias/implementar-mfa-obligatorio-servidor-ssh) (*Un paso esencial para blindar tus accesos críticos*).
 

@@ -1,9 +1,10 @@
 ---
 title: "Exposición masiva de credenciales Cloud e IA en Git: 26.400 API Keys activas en repositorios públicos"
+seo_title: "26.400 claves de API expuestas en Git"
 date: "2026-10-29T15:48:00+02:00"
 slug: "exposicion-masiva-credenciales-cloud-ia-gitee"
 description: "Un análisis técnico de la filtración de 26.400 API Keys activas de OpenAI, DeepSeek y Alibaba Cloud en Gitee, y las medidas de rotación obligatorias."
-categories: ["Ciberseguridad", "Cloud"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["credenciales expuestas", "API keys leak", "seguridad cloud", "OpenAI API leak", "Gitee secret scan", "rotacion de secretos"]
 business_impact: "Riesgo directo de robo de datos corporativos, suplantación de identidad, costes imprevistos por consumo ilícito de modelos de IA y compromiso total de entornos cloud."
 image: "images/news-exposicion-masiva-credenciales-cloud-ia-gitee.jpg"

@@ -1,9 +1,10 @@
 ﻿---
 title: "Ciberataque al formulario web: Riesgo de sabotaje de correo en Pymes de Murcia y Almería"
+seo_title: "Ciberataque a un formulario web: sabotaje del correo"
 date: 2026-09-02T20:30:00+02:00
 slug: "ciberataque-formulario-sabotaje-reputacion-mailing"
 description: "Analizamos el ciberataque real recibido en nuestro formulario de contacto para sabotear la reputación de nuestro correo corporativo y qué deben hacer las Pymes de Murcia y Almería para evitar quedar incomunicadas."
-categories: ["Ciberseguridad", "Casos Reales", "Pymes Murcia y Almería"]
+categories: ["Ciberseguridad", "Casos Reales"]
 keywords: ["ciberataque formulario web pymes", "sabotaje correo corporativo", "ciberseguridad murcia", "ciberseguridad almeria", "lista negra spam empresas", "mantenimiento web pymes lorca", "seguridad formularios contacto"]
 image: "images/news-sabotaje-formulario-ciberataque.jpg"
 draft: false

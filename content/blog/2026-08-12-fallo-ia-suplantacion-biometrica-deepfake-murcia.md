@@ -1,5 +1,6 @@
 ---
 title: "El 'Fotograma Delator': Detenido en Murcia por Suplantación Biométrica con IA en Tiempo Real"
+seo_title: "Detenido en Murcia por suplantación con IA"
 date: 2026-08-12T15:10:00+02:00
 slug: "fallo-ia-suplantacion-biometrica-deepfake-murcia"
 description: "Un ciberdelincuente utilizó Inteligencia Artificial en tiempo real para modificar su rostro en videollamadas y obtener certificados digitales a nombre de terceros. Analizamos el ataque y cómo protegerse."

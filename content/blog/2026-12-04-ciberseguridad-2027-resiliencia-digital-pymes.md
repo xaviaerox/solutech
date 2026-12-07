@@ -1,9 +1,10 @@
 ---
 title: "Ciberseguridad en 2027: El giro estratégico hacia la resiliencia digital y el blindaje de la identidad corporativa"
+seo_title: "Ciberseguridad 2027: resiliencia e identidad"
 date: "2026-12-04T06:57:22+02:00"
 slug: "ciberseguridad-2027-resiliencia-digital-pymes"
 description: "Análisis estratégico sobre la resiliencia digital para 2027: manipulación de agentes de IA, ransomware sin cifrado y cumplimiento del Reglamento de Ciberresiliencia."
-categories: ["Ciberseguridad", "Estrategia IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["ciberseguridad 2027", "resiliencia digital pymes", "Reglamento de Ciberresiliencia CRA", "ransomware sin cifrado", "prompt injection ai", "seguridad identidad corporativa"]
 business_impact: "La evolución del cibercrimen desplazará el foco de la simple paralización de servidores al chantaje por exfiltración silenciosa y la suplantación sintética, obligando a las Pymes a adaptar su gobernanza IT antes de las exigencias del CRA."
 image: "images/news-ciberseguridad-2027-resiliencia-digital-pymes.jpg"

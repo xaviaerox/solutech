@@ -1,9 +1,10 @@
 ---
 title: "Cómo Utilizar la Inteligencia Artificial para Mejorar la Productividad de tu Empresa: Guía Definitiva 2026"
+seo_title: "Guía: IA para la productividad de tu empresa"
 date: 2026-07-21T18:00:00+02:00
 slug: "ia-productividad-empresas"
 description: "Guía práctica y sin humo sobre IA aplicada a pymes y autónomos: herramientas, automatizaciones, prompts y casos reales para Almería y Murcia."
-categories: ["Inteligencia Artificial", "Productividad"]
+categories: ["Inteligencia Artificial", "Gestión IT"]
 tags: ["IA", "automatización", "n8n", "ChatGPT", "Claude", "pymes", "transformación digital"]
 keywords: ["IA para pymes", "productividad con IA", "n8n automatización", "ChatGPT pymes", "Claude empresas", "IA Almería Murcia"]
 author: "Xavi Alonso - Solutech"

@@ -1,5 +1,6 @@
 ---
 title: "Operación SilentAir: El secuestro de redes telecom que inutiliza la autenticación por SMS"
+seo_title: "SilentAir: por qué el SMS ya no protege"
 date: "2026-11-13T16:54:15+02:00"
 slug: "silentair-secuestro-redes-telecom-interceptacion-sms-2fa"
 description: "El grupo SilentAir ha comprometido la red IPX de múltiples operadores para interceptar SMS de autenticación 2FA en tiempo real. Análisis de la vulnerabilidad y plan de sustitución de MFA."

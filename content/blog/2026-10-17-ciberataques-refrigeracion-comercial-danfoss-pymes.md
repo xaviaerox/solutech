@@ -1,9 +1,10 @@
 ---
 title: "Sabotaje industrial en el sector retail: cómo un fallo en controladores de refrigeración paralizó 700 supermercados"
+seo_title: "Danfoss: el fallo que paró 700 supermercados"
 date: "2026-10-17T12:39:02+02:00"
 slug: "ciberataques-refrigeracion-comercial-danfoss-pymes"
 description: "Analizamos el ataque a 700 supermercados en Francia mediante controladores Danfoss y Copeland expuestos, y el plan de aislamiento para Pymes."
-categories: ["Ciberseguridad", "Sistemas IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["ciberseguridad retail", "danfoss refrigeracion hackeo", "seguridad OT pymes", "stoik ciberseguro", "segmentacion de redes"]
 business_impact: "Pérdida total de inventario perecedero y parálisis operativa por la manipulación remota de sistemas de climatización y frío industrial."
 image: "images/news-ciberataques-refrigeracion-comercial-danfoss-pymes.jpg"
@@ -73,7 +74,7 @@ Para evitar que una intrusión en la red de control derive en el sabotaje de la 
 
 En Solutech abordamos la protección de las Pymes en Murcia, Almería y Alicante desde una perspectiva integral de gestión informática continua (MSP). No nos limitamos a instalar antivirus en los equipos de oficina; auditamos y protegemos la totalidad de la infraestructura de red que mantiene vivo el negocio.
 
-Nuestros servicios abarcan desde el despliegue de cortafuegos perimetrales y la segmentación de redes industriales hasta la implementación de monitorización 24/7 y sistemas de copias de seguridad inmutables. Mediante nuestras soluciones de gestión de identidades y canalización de accesos remotos seguros, garantizamos que sus proveedores de mantenimiento puedan trabajar sin poner en riesgo la continuidad operativa ni el inventario de su empresa.
+Nuestros servicios abarcan desde el despliegue de cortafuegos perimetrales y la segmentación de redes industriales hasta la implementación de monitorización continua y sistemas de copias de seguridad inmutables. Mediante nuestras soluciones de gestión de identidades y canalización de accesos remotos seguros, garantizamos que sus proveedores de mantenimiento puedan trabajar sin poner en riesgo la continuidad operativa ni el inventario de su empresa.
 
 > 💡 **Lectura recomendada:** Descubre cómo proteger otros vectores no convencionales en [Los Sistemas de Acceso Físico: Nueva Frontera de la Ciberseguridad en Pymes](/blog/sistemas-acceso-fisico-nueva-superficie-ataque-pymes/) (*Descubre cómo proteger activos industriales y de control ambiental*).
 

@@ -1,9 +1,10 @@
 ---
 title: "Plataformas CNAPP en la Pyme: Visibilidad Unificada para Contenedores y Cargas de Trabajo Cloud"
+seo_title: "CNAPP: seguridad unificada en la nube"
 date: 2026-06-25T11:36:47+02:00
 slug: "evolucion-plataformas-cnapp-seguridad-nube"
 description: "Por qué la convergencia de CSPM y CWPP en plataformas de protección nativa de nube (CNAPP) reduce drásticamente las alertas falsas y la superficie de ataque."
-categories: ["Ciberseguridad", "Cloud Computing"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["CNAPP", "seguridad en la nube", "gestión de riesgos", "ciberseguridad pymes", "protección de datos"]
 image: "images/news-evolucion-plataformas-cnapp-seguridad-nube.jpg"
 business_impact: "La falta de visibilidad unificada en entornos cloud puede derivar en brechas de datos críticas, sanciones por incumplimiento normativo y paradas operativas costosas."

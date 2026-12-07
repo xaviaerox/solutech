@@ -1,9 +1,10 @@
 ---
 title: "Control Total en el Streaming del Mundial 2026: Cómo una Falla de Control de Acceso Pudo Silenciar la Copa del Mundo"
+seo_title: "Mundial 2026: el fallo que pudo cortar el streaming"
 date: 2026-06-20T12:30:00+02:00
 slug: "control-total-streaming-mundial-2026-vulnerabilidad-fifa"
 description: "Análisis técnico sobre la vulnerabilidad crítica en la plataforma de la FIFA que dio acceso completo a las transmisiones y sistemas del Mundial 2026."
-categories: ["Ciberseguridad", "Vulnerabilidades", "Control de Acceso"]
+categories: ["Ciberseguridad", "Vulnerabilidades"]
 keywords: ["FIFA hack", "Mundial 2026", "ciberseguridad", "control de acceso", "BobDaHacker", "vulnerabilidad API"]
 image: "images/blog-hackeo-fifa-transmisiones-mundial-2026.png"
 draft: false

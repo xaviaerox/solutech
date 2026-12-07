@@ -1,9 +1,10 @@
 ---
 title: "El engaño del backup convencional: por qué el 84% de las empresas carece de inmutabilidad real frente al ransomware"
+seo_title: "Copias inmutables: por qué tu backup no basta"
 date: "2026-09-03T13:11:51+02:00"
 slug: "engano-backup-convencional-inmutabilidad-ransomware-pymes"
 description: "El 83% de las empresas sufre ciberataques exitosos y solo el 39% logra recuperar sus datos. Analizamos la brecha de inmutabilidad en el almacenamiento corporativo."
-categories: ["Ciberseguridad", "Continuidad de Negocio"]
+categories: ["Ciberseguridad", "Copias y Continuidad"]
 keywords: ["backup inmutable", "ransomware pymes", "recuperacion de datos", "resiliencia empresarial", "ciberseguridad almeria murcia"]
 business_impact: "El 84% de las organizaciones opera bajo una falsa sensación de seguridad al utilizar sistemas de almacenamiento de copias alterables, lo que incrementa las parálisis operativas a más de 5 días y dispara las pérdidas de datos no recuperables."
 image: "images/news-engano-backup-convencional-inmutabilidad-ransomware-pymes.jpg"

@@ -1,9 +1,10 @@
 ---
 title: "Archivos Descargados: La Puerta de Entrada al Robo de Credenciales que Amenaza a su Pyme"
+seo_title: "Archivos descargados y robo de credenciales"
 date: 2026-08-19T09:27:27+02:00
 slug: "archivos-descargados-robo-credenciales-pyme"
 description: "Descubre cómo el 35% de los robos de credenciales en Pymes se inicia con la ejecución de archivos descargados. Protege tu negocio de este riesgo silencioso."
-categories: ["Ciberseguridad", "Riesgos Pyme", "Protección de Datos"]
+categories: ["Ciberseguridad", "Protección de Datos"]
 keywords: ["robo de credenciales", "ciberseguridad pymes", "malware descarga", "seguridad informática", "protección de datos"]
 image: "images/news-archivos-descargados-robo-credenciales-pyme.jpg"
 draft: false

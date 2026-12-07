@@ -1,5 +1,6 @@
 ---
 title: "Campañas Masivas de Phishing Suplantan Alertas de Caída de Microsoft 365: Cómo Proteger a tu Pyme"
+seo_title: "Phishing con falsas caídas de Microsoft 365"
 date: "2026-11-17T18:04:13+02:00"
 slug: "phishing-suplantacion-alertas-caida-microsoft-365"
 description: "Analizamos la oleada global de phishing que suplanta alertas de interrupción de Microsoft 365 para robar credenciales corporativas a pymes."

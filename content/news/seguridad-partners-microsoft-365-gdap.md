@@ -1,9 +1,10 @@
 ---
 title: "Riesgos en la Cadena de Suministro: Cómo Auditar y Restringir Permisos de Partners en Microsoft 365 con GDAP"
+seo_title: "Microsoft 365: limita los permisos de partners"
 date: 2026-07-05T11:01:07+02:00
 slug: "seguridad-partners-microsoft-365-gdap"
 description: "Guía técnica para migrar de permisos delegados heredados (DAP) a privilegios de administración pormenorizados (GDAP) y evitar accesos no autorizados a tu tenant."
-categories: ["Ciberseguridad", "Soporte IT"]
+categories: ["Ciberseguridad", "Gestión IT"]
 keywords: ["seguridad microsoft 365", "partner microsoft almeria", "gdap microsoft", "ciberseguridad pymes murcia"]
 image: "images/news-seguridad-partners-microsoft-365-gdap.jpg"
 draft: false

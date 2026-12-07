@@ -1,9 +1,10 @@
 ---
 title: "Intrusiones Paralelas: Cuando Dos Actores de Amenaza Coinciden en la Misma Red Corporativa"
+seo_title: "Intrusiones paralelas en la misma red"
 date: 2026-06-23T14:08:54+02:00
 slug: "analisis-intrusiones-paralelas-ciberseguridad"
 description: "Análisis forense de incidentes donde múltiples atacantes explotan simultáneamente un servidor expuesto, complicando la contención y respuesta en Pymes."
-categories: ["Ciberseguridad", "Análisis de Amenazas"]
+categories: ["Ciberseguridad"]
 keywords: ["ciberseguridad", "respuesta ante incidentes", "intrusión paralela", "seguridad pymes", "detección de amenazas"]
 image: "images/news-analisis-intrusiones-paralelas-ciberseguridad.jpg"
 business_impact: "La presencia de múltiples atacantes simultáneos puede enmascarar el alcance real de una brecha, provocando que las medidas de contención tradicionales sean insuficientes y prolongando el tiempo de inactividad operativa."

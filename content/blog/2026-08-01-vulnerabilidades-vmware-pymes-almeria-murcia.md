@@ -1,9 +1,10 @@
 ---
 title: "Múltiples Vulnerabilidades en VMware: ¿Está su Pyme de Almería o Murcia en Riesgo?"
+seo_title: "Vulnerabilidades en VMware: qué hacer en tu pyme"
 date: 2026-08-01T10:36:46+02:00
 slug: "vulnerabilidades-vmware-pymes-almeria-murcia"
 description: "INCIBE alerta sobre múltiples vulnerabilidades en productos VMware. Descubra cómo afectan a su Pyme y qué acciones tomar para proteger su infraestructura en Almería y Murcia."
-categories: ["Ciberseguridad", "Noticias", "Virtualización"]
+categories: ["Ciberseguridad", "Noticias", "Gestión IT"]
 keywords: ["VMware", "vulnerabilidades", "ciberseguridad Pymes", "seguridad informática", "Almería", "Murcia", "MSP"]
 image: "images/news-vulnerabilidades-vmware-pymes-almeria-murcia.jpg"
 draft: false

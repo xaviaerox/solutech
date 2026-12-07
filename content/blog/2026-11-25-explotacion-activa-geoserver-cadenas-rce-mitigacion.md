@@ -1,5 +1,6 @@
 ---
 title: "Explotación activa de GeoServer: análisis de las vulnerabilidades RCE y guía de mitigación"
+seo_title: "GeoServer: fallos RCE explotados y mitigación"
 date: "2026-11-25T18:57:02+02:00"
 slug: "explotacion-activa-geoserver-cadenas-rce-mitigacion"
 description: "Análisis técnico de las vulnerabilidades CVE-2026-120705 y CVE-2026-129243 en GeoServer expuestas a cadenas de ejecución remota de código sin autenticación."

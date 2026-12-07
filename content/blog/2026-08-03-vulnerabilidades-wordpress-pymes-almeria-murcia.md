@@ -1,9 +1,10 @@
 ---
 title: "Múltiples Vulnerabilidades en WordPress: ¿Está su Pyme de Almería o Murcia en Riesgo?"
+seo_title: "Vulnerabilidades en WordPress: qué hacer en tu pyme"
 date: 2026-08-03T12:17:03+02:00
 slug: "vulnerabilidades-wordpress-pymes-almeria-murcia"
 description: "Descubra cómo las recientes vulnerabilidades en WordPress Core afectan a su Pyme y qué medidas urgentes debe tomar para proteger su web."
-categories: ["Ciberseguridad", "WordPress", "Actualidad"]
+categories: ["Ciberseguridad", "Gestión IT", "Noticias"]
 keywords: ["vulnerabilidades WordPress", "seguridad WordPress Pymes", "actualizar WordPress", "ciberseguridad web", "protección web Pymes", "mantenimiento WordPress Almería", "mantenimiento WordPress Murcia"]
 image: "images/news-vulnerabilidades-wordpress-pymes-almeria-murcia.jpg"
 draft: false

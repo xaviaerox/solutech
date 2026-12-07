@@ -1,5 +1,6 @@
 ---
 title: "Adopción Práctica de IA en la Pyme: Automatización de Flujos y Productividad sin Brechas de Seguridad"
+seo_title: "IA en la pyme: por dónde empezar"
 date: 2026-07-21T18:05:00+02:00
 slug: "ia-pyme-empezar-esta-semana"
 description: "Estrategia paso a paso para implementar herramientas de inteligencia artificial en departamentos de compras, facturación y soporte minimizando fugas de datos."

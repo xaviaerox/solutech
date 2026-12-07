@@ -1,9 +1,10 @@
 ---
 title: "El caso Cyberleek y GTA VI: qué nos enseña la mayor filtración del año sobre el eslabón más débil de cualquier empresa"
+seo_title: "Cyberleek y GTA VI: lecciones de la filtración"
 date: 2026-08-23T10:00:00+02:00
 slug: "cyberleek-gta-vi-filtracion-lecciones-ciberseguridad-pymes"
 description: "Cyberleek filtra la build de GTA VI, exige cambios a Rockstar y activa un 'dead man's switch'. ¿Cómo la intrusión por phishing a un empleado de Rockstar India expone el eslabón más débil de cualquier pyme?"
-categories: ["Ciberseguridad", "Casos Reales", "Gestión de Riesgos"]
+categories: ["Ciberseguridad", "Casos Reales"]
 tags: ["ciberseguridad", "GTA VI", "Cyberleek", "phishing", "ingeniería social", "Dead Man Switch", "pymes", "Almería", "Murcia"]
 keywords: ["filtracion GTA VI", "Cyberleek Rockstar", "dead mans switch hacker", "phishing empleados pymes", "ciberseguridad pymes almeria murcia", "ingenieria social empresas", "auditoria ciberseguridad gratis"]
 image: "images/news-cyberleek-gta-vi-filtracion-lecciones-ciberseguridad-pymes.jpg"
@@ -144,5 +145,4 @@ Que la seguridad técnica es inútil si el factor humano no está respaldado por
 
 **Artículos relacionados recomendados:**
 * 📰 [JabaROOT: Análisis del caso de ciberespionaje, datos filtrados y lecciones para la Pyme](/blog/jabaroot-filtraciones-lecciones-pymes/)
-* 📰 [Alerta de Phishing en Almería: Cómo identificar correos fraudulentos](/blog/phishing-almeria-alerta/)
 * 📰 [El Riesgo Cibernético es Financiero: Por Qué su Pyme Debe Priorizar la Ciberseguridad](/blog/riesgo-cibernetico-financiero-pymes-almeria-murcia/)

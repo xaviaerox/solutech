@@ -1,5 +1,6 @@
 ---
 title: "Fallos Críticos en VMware Avi Load Balancer: Pasos para Evitar la Manipulación de Tráfico Interno"
+seo_title: "Fallos críticos en VMware Avi Load Balancer"
 date: 2026-07-15T10:44:24+02:00
 slug: "vulnerabilidades-vmware-avi-load-balancer-pyme"
 description: "Evaluación de seguridad en balanceadores de carga VMware Avi y directivas de autenticación estricta en el plano de control para evitar accesos indebidos."

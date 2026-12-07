@@ -1,11 +1,12 @@
 ---
 title: "AZ-900 en 2026: qué estudiar de verdad (y qué ignorar) si vienes de sysadmin"
+seo_title: "AZ-900 en 2026: qué estudiar si eres sysadmin"
 date: 2026-07-11T09:00:00+02:00
 slug: "az-900-en-2026-que-estudiar-de-verdad-si-vienes-de-sysadmin"
 draft: false
 description: "Resumen práctico de la certificación Azure Fundamentals para perfiles ASIR/sysadmin: los tres bloques que importan, las trampas más repetidas del examen, y guía de estudio completa en PDF para descargar."
 tags: ["azure", "az-900", "certificaciones", "cloud", "microsoft"]
-categories: ["Certificaciones"]
+categories: ["Guías"]
 keywords: ["azure", "az-900", "certificaciones", "cloud", "microsoft", "sysadmin", "estudiar az-900"]
 image: "images/guias-az900.jpg"
 aliases:

@@ -1,9 +1,10 @@
 ---
 title: "Operaciones del Ransomware 'The Gentlemen': Vectores de Doble Extorsión y Tácticas de Cifrado"
+seo_title: "Ransomware The Gentlemen: cómo opera"
 date: 2026-06-18T14:58:19+02:00
 slug: "desvelando-administrador-the-gentlemen-ransomware"
 description: "Perfil técnico del actor de amenazas The Gentlemen, sus tácticas de persistencia y cómo blindar repositorios de copia de seguridad inmutables."
-categories: ["Ciberseguridad", "Ransomware"]
+categories: ["Ciberseguridad"]
 keywords: ["Ransomware The Gentlemen", "ciberseguridad Pymes", "ataques cibernéticos", "seguridad perimetral", "Alexander Yapaev"]
 image: "images/blog-desvelando-administrador-the-gentlemen-ransomware.jpg"
 draft: false

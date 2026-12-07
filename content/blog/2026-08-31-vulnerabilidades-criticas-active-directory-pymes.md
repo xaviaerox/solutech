@@ -1,9 +1,10 @@
 ---
 title: "Alerta Crítica: Nuevas Vulnerabilidades de Escalada de Privilegios en Active Directory"
+seo_title: "Active Directory: escalada de privilegios"
 date: "2026-08-31T00:00:00+02:00"
 slug: "vulnerabilidades-criticas-active-directory-pymes"
 description: "Descubren ResetNightmare y KerberLoss, vulnerabilidades críticas en Active Directory que permiten escalada de privilegios. Proteja su Pyme en Almería y Murcia."
-categories: ["Ciberseguridad", "Gestión de Identidades"]
+categories: ["Ciberseguridad"]
 keywords: ["Active Directory", "escalada de privilegios", "ciberseguridad pymes", "ResetNightmare", "KerberLoss", "seguridad identidad", "Almería", "Murcia"]
 business_impact: "La explotación de estas vulnerabilidades puede llevar al compromiso total del dominio, parálisis operativa y robo de datos críticos para cualquier Pyme."
 image: "images/news-vulnerabilidades-criticas-active-directory-pymes.jpg"
@@ -79,7 +80,7 @@ En Solutech, entendemos que la gestión de estas complejidades puede ser abrumad
 
 La protección de Active Directory no termina con la aplicación de parches. Es un proceso continuo que requiere una estrategia de ciberseguridad integral. Esto incluye:
 
-*   **Monitorización 24/7:** Un centro de operaciones de seguridad (SOC) gestionado puede detectar anomalías en tiempo real, como intentos de escalada de privilegios o movimientos laterales.
+*   **Monitorización continua:** Un centro de operaciones de seguridad (SOC) gestionado puede detectar anomalías en tiempo real, como intentos de escalada de privilegios o movimientos laterales.
 *   **Copias de Seguridad Inmutables:** Asegure que sus backups de Active Directory sean inmutables y estén aislados, permitiendo una recuperación rápida y limpia ante un ataque de ransomware.
 *   **Auditorías Periódicas:** Realice auditorías de seguridad regulares para identificar configuraciones erróneas o vulnerabilidades emergentes, como las que afectan a otros componentes críticos como [VMware](/blog/vulnerabilidades-vmware-pymes-almeria-murcia/).
 
