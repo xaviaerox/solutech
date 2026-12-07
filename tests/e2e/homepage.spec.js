@@ -12,14 +12,13 @@ test.describe('Solutech Corporate Portal E2E Suite', () => {
     const h1 = page.locator('h1');
     await expect(h1).toBeVisible();
 
-    // Validate Schema.org structured data script present with AggregateRating and Review
+    // Validate Schema.org ProfessionalService without self-published ratings (ADR-042)
     const schemaScript = page.locator('script[type="application/ld+json"]');
     await expect(schemaScript.first()).toBeAttached();
     const schemaJson = JSON.parse(await schemaScript.first().textContent());
-    expect(schemaJson.aggregateRating).toBeDefined();
-    expect(schemaJson.aggregateRating.ratingValue).toBe('5.0');
-    expect(Array.isArray(schemaJson.review)).toBe(true);
-    expect(schemaJson.review.length).toBeGreaterThanOrEqual(3);
+    expect(schemaJson['@type']).toBe('ProfessionalService');
+    expect(schemaJson.aggregateRating).toBeUndefined();
+    expect(schemaJson.review).toBeUndefined();
   });
 
   test('Quienes Somos page renders corporate identity and client reviews with dynamic rating stars', async ({ page }) => {

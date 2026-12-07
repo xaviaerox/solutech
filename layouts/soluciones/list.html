@@ -7,27 +7,27 @@
     <h1 class="section-h">Proyectos concretos,<br><em>precio cerrado.</em></h1>
     <p>Para cuando necesitas resolver una cosa concreta: el correo, las copias, la red o la seguridad. Te decimos el precio antes de empezar y lo dejamos funcionando y documentado.</p>
   </div>
-  <div class="sol-grid">
+  <div class="sl-grid">
     {{ range site.Data.soluciones }}
-    <article class="sol-card" id="{{ .id }}" tabindex="0" style="--a: {{ .color | safeCSS }};">
-      <div class="sol-card-top">
-        <span class="sol-card-icon">{{ partial "sol-icon.html" .icon }}</span>
+    <article class="sl-card" id="{{ .id }}" tabindex="0" style="--a: {{ .color | safeCSS }};">
+      <div class="sl-card-top">
+        <span class="sl-card-icon">{{ partial "sol-icon.html" .icon }}</span>
         <div>
-          <h2 class="sol-card-name">{{ .name }}</h2>
-          <p class="sol-card-brand">{{ .brand }}</p>
+          <h2 class="sl-card-name">{{ .name }}</h2>
+          <p class="sl-card-brand">{{ .brand }}</p>
         </div>
       </div>
-      <div class="sol-card-body">
+      <div class="sl-card-body">
         <p>{{ .desc }}</p>
-        <div class="sol-card-foot">
-          <span class="sol-card-price">{{ .price }}</span>
-          <a href="{{ site.Params.booking_url }}" class="sol-card-link" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'soluciones-{{ .id }}'});}">Pedir revisión gratuita</a>
+        <div class="sl-card-foot">
+          <span class="sl-card-price">{{ .price }}</span>
+          <a href="{{ site.Params.booking_url }}" class="sl-card-link" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','click_reserva_revision',{ubicacion:'soluciones-{{ .id }}'});}">Pedir revisión gratuita</a>
         </div>
       </div>
     </article>
     {{ end }}
   </div>
-  <p class="sol-note">Precios sin IVA. El material (equipos, licencias, almacenamiento) se presupuesta aparte. Las marcas citadas pertenecen a sus respectivos propietarios.</p>
+  <p class="sl-note">Precios sin IVA. El material (equipos, licencias, almacenamiento) se presupuesta aparte. Las marcas citadas pertenecen a sus respectivos propietarios.</p>
   <div class="sol-lines-cta">
     <p>¿Prefieres que alguien se ocupe de todo cada mes?</p>
     <a href="{{ "/servicios/" | relURL }}" class="btn-o">Ver planes de mantenimiento</a>

@@ -328,25 +328,25 @@
 .sol-lines { position: relative; max-width: 1180px; margin: 0 auto; padding: 140px 5% 100px; }
 .sol-lines-head { max-width: 680px; margin-bottom: 48px; }
 .sol-lines-head p { color: var(--tm); font-size: 16px; line-height: 1.7; }
-.sol-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
-.sol-card { --a: var(--o); background: var(--s1); border: 1px solid var(--br); border-radius: 14px; padding: 22px; filter: grayscale(1); opacity: .62; transition: filter .35s, opacity .35s, border-color .35s, transform .35s; outline: none; }
-.sol-card:hover, .sol-card:focus-within, .sol-card.on { filter: none; opacity: 1; border-color: var(--a); transform: translateY(-2px); }
-.sol-card:focus-visible { box-shadow: 0 0 0 2px var(--a); }
-.sol-card-top { display: flex; gap: 14px; align-items: center; text-align: left; }
-.sol-card-top > div { flex: 1; min-width: 0; }
-.sol-card-icon { color: var(--a); width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.04); flex-shrink: 0; }
-.sol-card-name { font-size: 18px; font-weight: 600; color: var(--t); margin: 0; line-height: 1.3; }
-.sol-card-brand { font-size: 13px; color: var(--a); margin: 2px 0 0; }
-.sol-card-body { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
-.sol-card:hover .sol-card-body, .sol-card:focus-within .sol-card-body, .sol-card.on .sol-card-body { max-height: 260px; }
-.sol-card-body p { color: var(--tm); font-size: 14px; line-height: 1.65; margin: 16px 0 14px; }
-.sol-card-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--br); padding-top: 12px; }
-.sol-card-price { color: var(--t); font-weight: 600; font-size: 14px; }
-.sol-card-link { color: var(--a); font-size: 13px; text-decoration: none; }
-.sol-card-link:hover { text-decoration: underline; }
-.sol-note { color: var(--ts); font-size: 12px; margin-top: 20px; }
+.sl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
+.sl-card { --a: var(--o); background: var(--s1); border: 1px solid var(--br); border-radius: 14px; padding: 22px; filter: grayscale(1); opacity: .62; transition: filter .35s, opacity .35s, border-color .35s, transform .35s; outline: none; }
+.sl-card:hover, .sl-card:focus-within, .sl-card.on { filter: none; opacity: 1; border-color: var(--a); transform: translateY(-2px); }
+.sl-card:focus-visible { box-shadow: 0 0 0 2px var(--a); }
+.sl-card-top { display: flex; gap: 14px; align-items: center; text-align: left; }
+.sl-card-top > div { flex: 1; min-width: 0; }
+.sl-card-icon { color: var(--a); width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.04); flex-shrink: 0; }
+.sl-card-name { font-size: 18px; font-weight: 600; color: var(--t); margin: 0; line-height: 1.3; }
+.sl-card-brand { font-size: 13px; color: var(--a); margin: 2px 0 0; }
+.sl-card-body { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
+.sl-card:hover .sl-card-body, .sl-card:focus-within .sl-card-body, .sl-card.on .sl-card-body { max-height: 260px; }
+.sl-card-body p { color: var(--tm); font-size: 14px; line-height: 1.65; margin: 16px 0 14px; }
+.sl-card-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--br); padding-top: 12px; }
+.sl-card-price { color: var(--t); font-weight: 600; font-size: 14px; }
+.sl-card-link { color: var(--a); font-size: 13px; text-decoration: none; }
+.sl-card-link:hover { text-decoration: underline; }
+.sl-note { color: var(--ts); font-size: 12px; margin-top: 20px; }
 .sol-lines-cta { margin-top: 56px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
 .sol-lines-cta p { color: var(--tm); margin: 0; }
-@media (hover: none) { .sol-card { filter: none; opacity: 1; } .sol-card-body { max-height: none; } }
-@media (prefers-reduced-motion: reduce) { .sol-card, .sol-card-body { transition: none; } }
-@media (max-width: 480px) { .sol-grid { grid-template-columns: 1fr; } .sol-lines { padding-top: 110px; } }
+@media (hover: none) { .sl-card { filter: none; opacity: 1; } .sl-card-body { max-height: none; } }
+@media (prefers-reduced-motion: reduce) { .sl-card, .sl-card-body { transition: none; } }
+@media (max-width: 480px) { .sl-grid { grid-template-columns: 1fr; } .sol-lines { padding-top: 110px; } }
