@@ -121,7 +121,7 @@ export function initCyberCheck() {
           scoreBadge.textContent = "RIESGO MODERADO";
         }
         if (riskTitle) riskTitle.textContent = "Vulnerabilidades Parciales Detectadas";
-        if (riskDesc) riskDesc.textContent = "Existen medidas básicas de seguridad pero carece de monitoreo proactivo 24/7 y verificación de restauración de backups.";
+        if (riskDesc) riskDesc.textContent = "Existen medidas básicas de seguridad pero carece de monitorización proactiva y de verificación de restauración de backups.";
       } else {
         currentRiskLevel = "RIESGO BAJO";
         if (scoreBadge) {

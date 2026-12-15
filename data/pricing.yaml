@@ -1,57 +1,57 @@
 - id: pack-s-essential
-  name: S Essential
+  name: Esencial
   price: "99 €"
   period: "<small> / mes</small>"
-  target: Tu informática, simplemente funcionando
+  target: Lo esencial, siempre al día
   features:
-    - Soporte remoto (respuesta en 48 h laborables)
-    - Parches y actualizaciones gestionadas
-    - Seguridad básica de endpoints
-    - Backup gestionado verificado
-    - 2 visitas preventivas al año
+    - Soporte remoto, con primera respuesta en 48 h laborables
+    - Actualizaciones y mantenimiento preventivo, sin que tengas que acordarte
+    - Protección de tus equipos gestionada
+    - Copias de seguridad con comprobaciones
+    - Revisión en tu oficina 2 veces al año e informe trimestral
   cta: Empezar
   link: "/contacto/?plan=s-essential"
 
 - id: pack-s-pro
-  name: S Pro
+  name: Profesional
   price: "149 €"
   period: "<small> / mes</small>"
-  target: Prevención antes de que surja el problema
+  target: Prevención y continuidad
   highlight: true
   badge: Más popular
   features:
-    - Todo de S Essential (respuesta en 24 h laborables)
-    - Monitorización continua de equipos y copias
-    - Ciberseguridad y backup ampliados
-    - Gestión de red y WiFi corporativa
-    - 4 visitas preventivas al año
+    - Todo lo del Esencial, con primera respuesta en 24 h laborables
+    - Avisos de equipos, servicios y copias antes de que el problema vaya a más
+    - Seguridad y copias ampliadas, con doble verificación y revisión de accesos
+    - Red y WiFi de la oficina gestionadas
+    - Revisión en tu oficina 4 veces al año y plan de mejora
   cta: Empezar
   link: "/contacto/?plan=s-pro"
 
 - id: pack-m-basic
-  name: M Basic
+  name: Empresa
   price: "199 €"
   period: "<small> / mes</small>"
-  target: Tu empresa gestionada como si tuvieras IT interno
+  target: Control y orden en tu empresa
   features:
-    - Todo de S Pro (respuesta en 24 h laborables)
-    - Seguridad y backup totalmente gestionados
-    - Documentación e inventario completos
-    - Automatizaciones IT básicas
-    - 6 visitas preventivas al año
+    - Todo lo del Profesional (primera respuesta en 24 h laborables)
+    - Seguridad y copias gestionadas por nosotros
+    - Todo documentado - equipos, usuarios, red y proveedores
+    - Reunión tecnológica y automatizaciones sencillas
+    - Revisión en tu oficina 6 veces al año
   cta: Empezar
   link: "/contacto/?plan=m-basic"
 
 - id: pack-m-pro
-  name: M Pro
+  name: Empresa Plus
   price: "299 €"
   period: "<small> / mes</small>"
-  target: Tu Director IT externo, sin interrupciones
+  target: Tu departamento IT externo
   features:
-    - Todo de M Basic (respuesta prioritaria en 8 h laborables)
-    - Seguridad y backup nivel avanzado
-    - Informe ejecutivo mensual
-    - Roadmap y reunión tecnológica
-    - 12 visitas preventivas al año
+    - Todo lo de Empresa, con primera respuesta prioritaria en 8 h laborables
+    - Seguridad y copias de nivel avanzado
+    - Informe mensual e informe ejecutivo trimestral
+    - Reunión tecnológica y seguimiento del plan de mejora
+    - Revisión en tu oficina cada mes (12 al año)
   cta: Empezar
   link: "/contacto/?plan=m-pro"

@@ -17,47 +17,47 @@ export function initCalculator() {
 
   const PLANS = {
     s_essential: {
-      name: "S Essential",
+      name: "Esencial",
       price: 99,
       benefits: [
-        "Soporte remoto ilimitado (SLA 48h)",
-        "Parches y actualizaciones gestionadas",
-        "Seguridad básica de endpoints",
-        "Backup verificado incluido",
-        "2 visitas preventivas al año"
+        "Soporte remoto, primera respuesta en 48 h laborables",
+        "Actualizaciones y mantenimiento preventivo",
+        "Protección de equipos gestionada",
+        "Copias de seguridad con comprobaciones",
+        "2 revisiones al año en tu oficina"
       ]
     },
     s_pro: {
-      name: "S Pro",
+      name: "Profesional",
       price: 149,
       benefits: [
-        "Monitorización activa 24/7 (SLA 24h)",
-        "Ciberseguridad y backup ampliados",
-        "Gestión de red y WiFi corporativa",
-        "Inventario y documentación IT",
-        "4 visitas preventivas al año"
+        "Primera respuesta en 24 h laborables",
+        "Avisos antes de que el problema vaya a más",
+        "Seguridad y copias ampliadas",
+        "Red y WiFi de la oficina gestionadas",
+        "4 revisiones al año en tu oficina"
       ]
     },
     m_basic: {
-      name: "M Basic",
+      name: "Empresa",
       price: 199,
       benefits: [
-        "Seguridad y backup totalmente gestionados",
-        "SLA de respuesta < 24h laborables",
-        "Documentación e inventario completos",
-        "Automatizaciones IT básicas",
-        "6 visitas preventivas al año"
+        "Primera respuesta en 24 h laborables",
+        "Seguridad y copias gestionadas",
+        "Todo documentado e inventariado",
+        "Reunión tecnológica y automatizaciones sencillas",
+        "6 revisiones al año en tu oficina"
       ]
     },
     m_pro: {
-      name: "M Pro",
+      name: "Empresa Plus",
       price: 299,
       benefits: [
-        "SLA prioritario < 8h laborables",
-        "Seguridad y backup nivel avanzado",
-        "Informe ejecutivo mensual",
-        "Roadmap y reunión tecnológica",
-        "12 visitas preventivas al año"
+        "Primera respuesta prioritaria en 8 h laborables",
+        "Seguridad y copias de nivel avanzado",
+        "Informe mensual y ejecutivo trimestral",
+        "Plan de mejora con seguimiento",
+        "Revisión mensual en tu oficina"
       ]
     }
   };
